@@ -8,14 +8,7 @@
 
 ## Method
 
-```mermaid
-flowchart LR
-    A["Dysarthric speech"] --> B["Speech encoder"]
-    B --> C["CTC-guided pooling"]
-    C --> D["Speech adaptor"]
-    D -->|"Continuous prefix"| E["Pre-trained TTS backbone"]
-    E --> F["Reconstructed speech"]
-```
+![CP-DSR framework](docs/assets/framework.png)
 
 | Dimension | How CP-DSR handles it |
 | --- | --- |

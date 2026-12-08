@@ -1,0 +1,18 @@
+{
+  "data_paths": {
+    "TORGO": "../../data/TORGO",
+    "LibriTTS": "../../data/LibriTTS",
+    "maskgct_whisper_s2a/piper_tgt": "../../data/piper_tgt",
+    "CDSD": "../../data/CDSD",
+    "CDSD_Piper_targets_zh": "../../data/CDSD_Piper_targets_zh",
+    "AISHELL-1": "../../data/AISHELL-1",
+    "UASpeech": "../../data/UASpeech"
+  },
+  "python_envs": {
+    "seedvc": "../../envs/seedvc",
+    "qwen3tts": "../../envs/qwen3tts",
+    "jasper": "../../envs/jasper",
+    "unit_based": "../../envs/unit_based",
+    "wenet": "../../envs/wenet"
+  }
+}

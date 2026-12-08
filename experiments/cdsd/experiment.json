@@ -1,0 +1,15 @@
+{
+  "id": "cdsd",
+  "title": "CDSD Part B",
+  "methods": [
+    "cosyvoice",
+    "asr_tts",
+    "unit_based",
+    "flow_matching"
+  ],
+  "manifests": {
+    "train": "manifests/protocols.v1/cdsd/train.jsonl",
+    "dev": "manifests/protocols.v1/cdsd/dev.jsonl",
+    "test": "manifests/protocols.v1/cdsd/test.jsonl"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "F01": {
+    "speaker": "F01",
+    "text": "GIVING THOSE WHO OBSERVE HIM A PRONOUNCED FEELING OF THE UTMOST RESPECT",
+    "path": "TORGO/F01/Session1/wav_headMic/0035.wav",
+    "duration": 12.421625,
+    "words": 12,
+    "microphone": "headMic",
+    "md5": "cdcd436bd321b02382098d45df652eef"
+  },
+  "F03": {
+    "speaker": "F03",
+    "text": "IF YOU DESTROY CONFIDENCE IN BANKS YOU DO SOMETHING TO THE ECONOMY HE SAID",
+    "path": "TORGO/F03/Session2/wav_headMic/0006.wav",
+    "duration": 14.1100625,
+    "words": 14,
+    "microphone": "headMic",
+    "md5": "6d52a42ae1701a4f7a35baa12834e62a"
+  },
+  "F04": {
+    "speaker": "F04",
+    "text": "HE FURTHER PROPOSED GRANTS OF AN UNSPECIFIED SUM FOR EXPERIMENTAL HOSPITALS",
+    "path": "TORGO/F04/Session2/wav_headMic/0183.wav",
+    "duration": 9.95,
+    "words": 11,
+    "microphone": "headMic",
+    "md5": "c62bae2f581b316ad53e68dc1bc4e28c"
+  },
+  "M01": {
+    "speaker": "M01",
+    "text": "IF YOU DESTROY CONFIDENCE IN BANKS YOU DO SOMETHING TO THE ECONOMY HE SAID",
+    "path": "TORGO/M01/Session2_3/wav_headMic/0111.wav",
+    "duration": 16.083875,
+    "words": 14,
+    "microphone": "headMic",
+    "md5": "36164594a64892a042d1960f4c0a0307"
+  },
+  "M02": {
+    "speaker": "M02",
+    "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+    "path": "TORGO/M02/Session2/wav_headMic/0134.wav",
+    "duration": 17.4750625,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "b2be3db171ab8ae9026be9fa19520e68"
+  },
+  "M03": {
+    "speaker": "M03",
+    "text": "HE FURTHER PROPOSED GRANTS OF AN UNSPECIFIED SUM FOR EXPERIMENTAL HOSPITALS",
+    "path": "TORGO/M03/Session2/wav_headMic/0362.wav",
+    "duration": 7.6600625,
+    "words": 11,
+    "microphone": "headMic",
+    "md5": "190aaad7c17cf92806a609ae83d8048c"
+  },
+  "M04": {
+    "speaker": "M04",
+    "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+    "path": "TORGO/M04/Session2/wav_headMic/0282.wav",
+    "duration": 23.175,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "05886eacd81dd2799c9be4caed8df5d5"
+  },
+  "M05": {
+    "speaker": "M05",
+    "text": "TWICE EACH DAY HE PLAYS SKILLFULLY AND WITH ZEST UPON OUR SMALL ORGAN",
+    "path": "TORGO/M05/Session1/wav_headMic/0009.wav",
+    "duration": 20.85,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "86ae86520523eb598689321340f0fddc"
+  },
+  "FC01": {
+    "speaker": "FC01",
+    "text": "TWICE EACH DAY HE PLAYS SKILLFULLY AND WITH ZEST UPON OUR SMALL ORGAN",
+    "path": "TORGO/FC01/Session1/wav_headMic/0090.wav",
+    "duration": 6.915,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "bc5f53373b16c24564a8f747c5c0d147"
+  },
+  "FC02": {
+    "speaker": "FC02",
+    "text": "HE FURTHER PROPOSED GRANTS OF AN UNSPECIFIED SUM FOR EXPERIMENTAL HOSPITALS",
+    "path": "TORGO/FC02/Session3/wav_headMic/0107.wav",
+    "duration": 7.125,
+    "words": 11,
+    "microphone": "headMic",
+    "md5": "bde351dca19313088bcfacd8999a21de"
+  },
+  "FC03": {
+    "speaker": "FC03",
+    "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+    "path": "TORGO/FC03/Session1/wav_headMic/0374.wav",
+    "duration": 8.4950625,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "965dde8eb9a981e142c310f19e5a7653"
+  },
+  "MC01": {
+    "speaker": "MC01",
+    "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+    "path": "TORGO/MC01/Session1/wav_headMic/0289.wav",
+    "duration": 8.43,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "455240b6dbb0233531cf56999ab722b6"
+  },
+  "MC02": {
+    "speaker": "MC02",
+    "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+    "path": "TORGO/MC02/Session1/wav_headMic/0314.wav",
+    "duration": 8.16,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "7853e813325d3773c58f7c2c29e1217b"
+  },
+  "MC03": {
+    "speaker": "MC03",
+    "text": "HE FURTHER PROPOSED GRANTS OF AN UNSPECIFIED SUM FOR EXPERIMENTAL HOSPITALS",
+    "path": "TORGO/MC03/Session1/wav_headMic/0299.wav",
+    "duration": 6.455,
+    "words": 11,
+    "microphone": "headMic",
+    "md5": "b09d1a174f33a7b762499823d16ed7c4"
+  },
+  "MC04": {
+    "speaker": "MC04",
+    "text": "GIVING THOSE WHO OBSERVE HIM A PRONOUNCED FEELING OF THE UTMOST RESPECT",
+    "path": "TORGO/MC04/Session1/wav_headMic/0116.wav",
+    "duration": 5.965,
+    "words": 12,
+    "microphone": "headMic",
+    "md5": "81f06814049f1d5039db0224c53fab71"
+  }
+}

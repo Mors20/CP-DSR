@@ -1,0 +1,29 @@
+{
+  "name": "Unit-based DSR",
+  "dataset": "TORGO utterance-level held-out",
+  "method": {
+    "backbone": "TokAN",
+    "source_representation": "collapsed TokAN WavLM/VQ units",
+    "target_representation": "collapsed TokAN units from paired Piper target speech",
+    "auxiliary_loss": "41-class CMUdict ARPAbet CTC",
+    "decoder": "official frozen duration predictor + flow decoder + HiFT vocoder"
+  },
+  "training": {
+    "torgo_rows_per_epoch": 13452,
+    "libritts_rows_per_epoch": 13452,
+    "mixture": "50:50",
+    "epochs": 3,
+    "updates": 3363,
+    "world_size": 3,
+    "batch_size_per_gpu": 1,
+    "gradient_accumulation": 8,
+    "effective_global_batch": 24,
+    "peak_learning_rate": 5e-05,
+    "warmup_steps": 200,
+    "ctc_weight_start": 0.1,
+    "ctc_weight_end": 0.5,
+    "ctc_ramp_steps": 500,
+    "seed": 20260801
+  },
+  "canonical_checkpoint": "checkpoints/final_model.pt"
+}

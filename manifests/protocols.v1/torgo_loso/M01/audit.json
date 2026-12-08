@@ -1,0 +1,23 @@
+{
+  "fold": "M01",
+  "input_md5": {
+    "train_stage1": "60dc683f073c416bf891f621134d2892",
+    "train_stage2": "60dc683f073c416bf891f621134d2892",
+    "train_stage3": "923722031444e14c9641fe48573de1da",
+    "test": "10ac4611be8b57b6bddab7326f026ce8",
+    "test_headmic": "10ac4611be8b57b6bddab7326f026ce8",
+    "dev": "cdc5575d341ccb0e940f725bed099e75",
+    "train_monitor64": "cdc5575d341ccb0e940f725bed099e75",
+    "train_monitor100": "cdc5575d341ccb0e940f725bed099e75"
+  },
+  "output_md5": {
+    "train_stage1": "60dc683f073c416bf891f621134d2892",
+    "train_stage2": "60dc683f073c416bf891f621134d2892",
+    "train_stage3": "923722031444e14c9641fe48573de1da",
+    "test": "10ac4611be8b57b6bddab7326f026ce8",
+    "test_headmic": "10ac4611be8b57b6bddab7326f026ce8",
+    "dev": "cdc5575d341ccb0e940f725bed099e75",
+    "train_monitor64": "cdc5575d341ccb0e940f725bed099e75",
+    "train_monitor100": "cdc5575d341ccb0e940f725bed099e75"
+  }
+}

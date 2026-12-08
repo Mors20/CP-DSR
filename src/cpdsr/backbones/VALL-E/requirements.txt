@@ -1,0 +1,8 @@
+torch
+transformers
+numpy
+librosa
+soundfile
+einops
+jiwer
+openai-whisper

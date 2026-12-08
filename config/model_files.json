@@ -1,0 +1,1565 @@
+{
+  "assets": [
+    {
+      "source": "models/mandarin-wav2vec2-aishell1/README.md",
+      "relative": "pretrained/mandarin_wav2vec2/README.md",
+      "kind": "pretrained",
+      "bytes": 2709,
+      "sha256": "ce87ef9a63ba1b4e692e11052168027da963add5a1da55075ae03af134173dc0"
+    },
+    {
+      "source": "models/mandarin-wav2vec2-aishell1/config.json",
+      "relative": "pretrained/mandarin_wav2vec2/config.json",
+      "kind": "pretrained",
+      "bytes": 1951,
+      "sha256": "59d804fe088b03156f5d61f92fe3110f36859461e40ee5c39840d7bb4d6e9714"
+    },
+    {
+      "source": "models/mandarin-wav2vec2-aishell1/preprocessor_config.json",
+      "relative": "pretrained/mandarin_wav2vec2/preprocessor_config.json",
+      "kind": "pretrained",
+      "bytes": 258,
+      "sha256": "3698647300e38b0a83ccf0ee9b24834e2d262157410305d54a3a1f655ead3002"
+    },
+    {
+      "source": "models/mandarin-wav2vec2-aishell1/pytorch_model.bin",
+      "relative": "pretrained/mandarin_wav2vec2/pytorch_model.bin",
+      "kind": "pretrained",
+      "bytes": 390585875,
+      "sha256": "fa0d70b8f2da42801417e13cb6170db0b84c608136f2d65428501c0f36acbaf9"
+    },
+    {
+      "source": "models/mandarin-wav2vec2-aishell1/special_tokens_map.json",
+      "relative": "pretrained/mandarin_wav2vec2/special_tokens_map.json",
+      "kind": "pretrained",
+      "bytes": 87,
+      "sha256": "5168b7a3b67e97a6b5bbcbc80bed8c0f936b8ff556b6d6dfeadf2f6383901d2e"
+    },
+    {
+      "source": "models/mandarin-wav2vec2-aishell1/tokenizer_config.json",
+      "relative": "pretrained/mandarin_wav2vec2/tokenizer_config.json",
+      "kind": "pretrained",
+      "bytes": 259,
+      "sha256": "03f896f0d85c95a532231028f19f01c2b279195cfef9830e87a8e934350ec975"
+    },
+    {
+      "source": "models/mandarin-wav2vec2-aishell1/vocab.json",
+      "relative": "pretrained/mandarin_wav2vec2/vocab.json",
+      "kind": "pretrained",
+      "bytes": 53931,
+      "sha256": "b765026e4517de24ff67a450c872ffc3dbc2b78b0971ec7fede20a4b91307f39"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/asr_tts/cosyvoice_sft/llm.pt",
+      "relative": "checkpoints/torgo/loso/F01/asr_tts/cosyvoice_sft/llm.pt",
+      "kind": "checkpoint",
+      "bytes": 2023311908,
+      "sha256": "929070036a58ba1b484be2b44d6801670c55ab2e6aad36734b8c12be7ee41bb9"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/asr_tts/cosyvoice_sft/llm.pt",
+      "relative": "checkpoints/torgo/loso/M01/asr_tts/cosyvoice_sft/llm.pt",
+      "kind": "checkpoint",
+      "bytes": 2023311908,
+      "sha256": "a32046dbd4a1f63c93687c7faa8ce2c248cb7f0884ad764ab0eda211275bfefc"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/asr_tts/cosyvoice_sft/llm.pt",
+      "relative": "checkpoints/torgo/loso/M02/asr_tts/cosyvoice_sft/llm.pt",
+      "kind": "checkpoint",
+      "bytes": 2023311908,
+      "sha256": "0126c4d5f550de11214e6cccc4dfe9fa7fb212d93e7012b659d22597add164d2"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/asr_tts/cosyvoice_sft/llm.pt",
+      "relative": "checkpoints/torgo/loso/M04/asr_tts/cosyvoice_sft/llm.pt",
+      "kind": "checkpoint",
+      "bytes": 2023311908,
+      "sha256": "b1bdda271651fa3eb553d22de0632a82b041c79a2fab399f28c47f6563cecc51"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/flow_matching/patient_voice.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/flow_matching/patient_voice.pt",
+      "kind": "checkpoint",
+      "bytes": 141775108,
+      "sha256": "ef5ab4dc58428a6605ea6474b2bceb9a6b48ecdf07b9d7763059820914188fe9"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_text/added_tokens.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_text/added_tokens.json",
+      "kind": "checkpoint",
+      "bytes": 30,
+      "sha256": "ad6e3518e1ac75c1f277c3af874f8d73e62efe8bfb9ed78ff1745e6cffdd8318"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_text/config.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_text/config.json",
+      "kind": "checkpoint",
+      "bytes": 2458,
+      "sha256": "5570a0faa80b04eccb6fe717af1ce5867d0f94d55813123f8bb359e77924285e"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_text/model.safetensors",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_text/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1262003424,
+      "sha256": "a7df0a0ebdd19f17844a6e8df41dfa81776bbff27afc89e9f43524b4a718a2aa"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_text/preprocessor_config.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_text/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 256,
+      "sha256": "ffc72f475cd79680d5d659fbaefc691cdbcee5c9703a15faf708a5e91452a8d8"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_text/special_tokens_map.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_text/special_tokens_map.json",
+      "kind": "checkpoint",
+      "bytes": 96,
+      "sha256": "f17f705b191ddb9aef0b42e40869d325d79b2a1e229e0d51d72698b5d3e4fc90"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_text/tokenizer_config.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_text/tokenizer_config.json",
+      "kind": "checkpoint",
+      "bytes": 1095,
+      "sha256": "653e092596c16a178754a7e9c3f1b57090edcc3cd49f4e2912df7624d348a22c"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_text/vocab.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_text/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 331,
+      "sha256": "bdf532fae63a796075654b1c4c7053835e7a6c493bfc828c897827feef2af5d1"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/cosyvoice/stage2/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/cosyvoice/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649791,
+      "sha256": "b56a025f795c001943c676d524563e65737ca13999b9a61545400de5a5efb8fd"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/cosyvoice/stage3/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/cosyvoice/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649791,
+      "sha256": "a4f9d3245282f7c58c7a0718cb47f750fe8944b3a94100fdb45c9ca3d9776eba"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/qwen_tts/stage2/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/qwen_tts/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28894968,
+      "sha256": "4dfc8cc15c4a2066ec3e5079192482a02054d73189f0de628df4a5bade8972e4"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/qwen_tts/stage3/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/qwen_tts/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28895864,
+      "sha256": "0c471a7c3862bc2c738186a45dfdb889593f71045f3e12e0b1d93663694e16b3"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/gpt_sovits/stage2/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/gpt_sovits/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 367500949,
+      "sha256": "ef9ad7882220344ee7cb06f80725060ae6af5d1b5a62e523ea6ef249d5f6fdce"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/gpt_sovits/stage3/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/gpt_sovits/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 310516623,
+      "sha256": "ec96978943a9074b6a39104a9a2d95b0ffd72d1496dd9d50c4d3a27506687555"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/valle/stage2/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/valle/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1144425129,
+      "sha256": "97b8ac8d4216d05e2ba74856e27d6ee559c61d245fc8418d69c3214c4da59574"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/valle/stage3/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/valle/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1084861331,
+      "sha256": "03bdaa535b50f9b098a41878a70ca5ac7e9bc20a0924ab87753ac4d9d6fdad2b"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_phoneme/config.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_phoneme/config.json",
+      "kind": "checkpoint",
+      "bytes": 2518,
+      "sha256": "8ffc67867ad3393564e64f935877c639bd7815e44022691e0d079d9bd4573fae"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_phoneme/maskgct_phone_vocab.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_phoneme/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_phoneme/model.safetensors",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_phoneme/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1263364640,
+      "sha256": "d222fa9b052d7d9d6f8b72a4bf1cf65e49310051c8f10fc1b54b62983e2042e6"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_phoneme/preprocessor_config.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_phoneme/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/stage1_phoneme/vocab.json",
+      "relative": "checkpoints/torgo/utterance_heldout/stage1_phoneme/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/unit_based/final_model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/unit_based/final_model.pt",
+      "kind": "checkpoint",
+      "bytes": 692660092,
+      "sha256": "4fec5153e6b68fec4d43438bc42c23eca1d119b084cca206375e172e2fff86bd"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/asr_tts/lora/adapter.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/asr_tts/lora/adapter.pt",
+      "kind": "checkpoint",
+      "bytes": 18970334,
+      "sha256": "761de15578a1783449e2ac82c6b2464e983d7e7f1ba7a20e9de138f17705898d"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/asr_tts/lora/adapter_config.json",
+      "relative": "checkpoints/torgo/utterance_heldout/asr_tts/lora/adapter_config.json",
+      "kind": "checkpoint",
+      "bytes": 178,
+      "sha256": "d36b74c4b4b71361a5bdf5a06f7589940e2253080747d5c5d08122540b7c27bf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/shared/flow_matching/pretrained.pt",
+      "relative": "checkpoints/shared/flow_matching/pretrained.pt",
+      "kind": "checkpoint",
+      "bytes": 141774546,
+      "sha256": "07bf50a45ef77457ee95b97666d9ea14d7fe16d8422e04e02272358f3ae47e8c"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/flow_matching/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/flow_matching/model.pt",
+      "kind": "checkpoint",
+      "bytes": 141773780,
+      "sha256": "8a9f7b6d3232dfd72224fa584aa7ac13623205794b4f3ed2bcc61b624d22fdb3"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/stage1_text/added_tokens.json",
+      "relative": "checkpoints/uaspeech/stage1_text/added_tokens.json",
+      "kind": "checkpoint",
+      "bytes": 30,
+      "sha256": "ad6e3518e1ac75c1f277c3af874f8d73e62efe8bfb9ed78ff1745e6cffdd8318"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/stage1_text/config.json",
+      "relative": "checkpoints/uaspeech/stage1_text/config.json",
+      "kind": "checkpoint",
+      "bytes": 2458,
+      "sha256": "5570a0faa80b04eccb6fe717af1ce5867d0f94d55813123f8bb359e77924285e"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/stage1_text/model.safetensors",
+      "relative": "checkpoints/uaspeech/stage1_text/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1262003424,
+      "sha256": "1b8c8051df98bf749188876f101747234fa533b0a9e626657b3e9632dd7ab34a"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/stage1_text/preprocessor_config.json",
+      "relative": "checkpoints/uaspeech/stage1_text/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 256,
+      "sha256": "ffc72f475cd79680d5d659fbaefc691cdbcee5c9703a15faf708a5e91452a8d8"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/stage1_text/special_tokens_map.json",
+      "relative": "checkpoints/uaspeech/stage1_text/special_tokens_map.json",
+      "kind": "checkpoint",
+      "bytes": 96,
+      "sha256": "f17f705b191ddb9aef0b42e40869d325d79b2a1e229e0d51d72698b5d3e4fc90"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/stage1_text/tokenizer_config.json",
+      "relative": "checkpoints/uaspeech/stage1_text/tokenizer_config.json",
+      "kind": "checkpoint",
+      "bytes": 1095,
+      "sha256": "653e092596c16a178754a7e9c3f1b57090edcc3cd49f4e2912df7624d348a22c"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/stage1_text/vocab.json",
+      "relative": "checkpoints/uaspeech/stage1_text/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 331,
+      "sha256": "bdf532fae63a796075654b1c4c7053835e7a6c493bfc828c897827feef2af5d1"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/cosyvoice/stage2/model.pt",
+      "relative": "checkpoints/uaspeech/cosyvoice/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649599,
+      "sha256": "eb2bebeaae8412f9aa11c953fb474502b54f466d1e1aac8f135011c54b99f73a"
+    },
+    {
+      "source": "CP-DSR/checkpoints/uaspeech/cosyvoice/stage3/model.pt",
+      "relative": "checkpoints/uaspeech/cosyvoice/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649599,
+      "sha256": "38eda8d4c73b251ff711b5062a92c1a749bcf8deb9f11c79af071f05db1ae5cd"
+    },
+    {
+      "source": "CP-DSR/checkpoints/cdsd/unit_based/final_model.pt",
+      "relative": "checkpoints/cdsd/unit_based/final_model.pt",
+      "kind": "checkpoint",
+      "bytes": 692660092,
+      "sha256": "1e39c7fd8ef079092d52c3ee7c2d7559a7b2afc2a97ee420b25af31b46bdd00d"
+    },
+    {
+      "source": "CP-DSR/checkpoints/cdsd/asr_tts/lora/adapter.pt",
+      "relative": "checkpoints/cdsd/asr_tts/lora/adapter.pt",
+      "kind": "checkpoint",
+      "bytes": 18970334,
+      "sha256": "c8f486670d56274212a5c0ca2cf42587daa9aae33d1d175f1ba99f3aa32a06fe"
+    },
+    {
+      "source": "CP-DSR/checkpoints/cdsd/asr_tts/lora/adapter_config.json",
+      "relative": "checkpoints/cdsd/asr_tts/lora/adapter_config.json",
+      "kind": "checkpoint",
+      "bytes": 178,
+      "sha256": "d36b74c4b4b71361a5bdf5a06f7589940e2253080747d5c5d08122540b7c27bf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/cdsd/flow_matching/model.pt",
+      "relative": "checkpoints/cdsd/flow_matching/model.pt",
+      "kind": "checkpoint",
+      "bytes": 141773780,
+      "sha256": "eb37529b2b55f22200cdd36cb7846c6e5a97e8c6eadc578f1a89209264dc5441"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_text/config.json",
+      "relative": "checkpoints/torgo/loso/F01/stage1_text/config.json",
+      "kind": "checkpoint",
+      "bytes": 2628,
+      "sha256": "b50cad67c7e9448d8fee0351b41fc666179c71b0ca378ab45e8df690fbff8962"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_text/model.safetensors",
+      "relative": "checkpoints/torgo/loso/F01/stage1_text/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1262003424,
+      "sha256": "0d46a3e0e1c88a3862286b345ba63fb10903a1f8ce0b36733155795e5606ddc4"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_text/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/F01/stage1_text/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/config.json",
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/config.json",
+      "kind": "checkpoint",
+      "bytes": 2518,
+      "sha256": "8ffc67867ad3393564e64f935877c639bd7815e44022691e0d079d9bd4573fae"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/maskgct_phone_vocab.json",
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/model.safetensors",
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1263364640,
+      "sha256": "05e60e1adfcaaf340e042e2a71c8893cfe0ba2f51ff80a12a2faac9a1ce6dd5f"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/vocab.json",
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/cosyvoice/stage2/model.pt",
+      "relative": "checkpoints/torgo/loso/F01/cosyvoice/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "aac90c13dc1630a98501fe52c247d6d327ee5a75f15d32a4f640238217955e0c"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/cosyvoice/stage3/model.pt",
+      "relative": "checkpoints/torgo/loso/F01/cosyvoice/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "6426b8d414face87efe067e07aea06d5e2212cda19150bc8619b2fe5bdc7c53c"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/unit_based/final_model.pt",
+      "relative": "checkpoints/torgo/loso/F01/unit_based/final_model.pt",
+      "kind": "checkpoint",
+      "bytes": 692660092,
+      "sha256": "880c479ca9653cb6174bad5b70409e09689be41d9b4925a57fba37777b417486"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/flow_matching/last.pt",
+      "relative": "checkpoints/torgo/loso/F01/flow_matching/last.pt",
+      "kind": "checkpoint",
+      "bytes": 141773038,
+      "sha256": "d610926e53a83aa2c0a40a555294c078e5702ba3f12fc02318bb03daae5b3aa6"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/asr_tts/lora/adapter.pt",
+      "relative": "checkpoints/torgo/loso/F01/asr_tts/lora/adapter.pt",
+      "kind": "checkpoint",
+      "bytes": 18970334,
+      "sha256": "43fc6da9eb7dfa8bcebc35a87040baf177e43f9faf6140fe501cd24764e7ee67"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/asr_tts/lora/adapter_config.json",
+      "relative": "checkpoints/torgo/loso/F01/asr_tts/lora/adapter_config.json",
+      "kind": "checkpoint",
+      "bytes": 178,
+      "sha256": "d36b74c4b4b71361a5bdf5a06f7589940e2253080747d5c5d08122540b7c27bf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_text/config.json",
+      "relative": "checkpoints/torgo/loso/M01/stage1_text/config.json",
+      "kind": "checkpoint",
+      "bytes": 2628,
+      "sha256": "576e3e2204772c3c28499cd70a780964a3c855122020fdca3e22a2e6645abf9d"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_text/model.safetensors",
+      "relative": "checkpoints/torgo/loso/M01/stage1_text/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1262003424,
+      "sha256": "af3e049c3ed29be941650be76a1faf725a3c4f4400bdc93b6450c12db68e1989"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_text/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/M01/stage1_text/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/config.json",
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/config.json",
+      "kind": "checkpoint",
+      "bytes": 2518,
+      "sha256": "8ffc67867ad3393564e64f935877c639bd7815e44022691e0d079d9bd4573fae"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/maskgct_phone_vocab.json",
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/model.safetensors",
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1263364640,
+      "sha256": "fc1d72b9fba6b0f0782d496bdc642e08b1475238ec20624b850415f29bac87e7"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/vocab.json",
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/cosyvoice/stage2/model.pt",
+      "relative": "checkpoints/torgo/loso/M01/cosyvoice/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "b50dcb19aaa43a2f397ce04a081a79ffd85ec3c27ade625c867ee9fdde5503f4"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/cosyvoice/stage3/model.pt",
+      "relative": "checkpoints/torgo/loso/M01/cosyvoice/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "1be581d4ab0bd692994f85fe03a234482c71f64f3325f18202c25f3932a6b532"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/unit_based/final_model.pt",
+      "relative": "checkpoints/torgo/loso/M01/unit_based/final_model.pt",
+      "kind": "checkpoint",
+      "bytes": 692660092,
+      "sha256": "63592efb91db9a35254724b64f2715b35f036f54f4f22cba44858f5f5ea4e522"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/flow_matching/last.pt",
+      "relative": "checkpoints/torgo/loso/M01/flow_matching/last.pt",
+      "kind": "checkpoint",
+      "bytes": 141773038,
+      "sha256": "8725a82b6beb81205e91be389f29b360657e209a9ec1890f3b65f6bbb5a9d419"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/asr_tts/lora/adapter.pt",
+      "relative": "checkpoints/torgo/loso/M01/asr_tts/lora/adapter.pt",
+      "kind": "checkpoint",
+      "bytes": 18970334,
+      "sha256": "5b7b5e2eb389078c529e08a849d8dfa8d27de32c587d1ca317d621d280a9ea87"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/asr_tts/lora/adapter_config.json",
+      "relative": "checkpoints/torgo/loso/M01/asr_tts/lora/adapter_config.json",
+      "kind": "checkpoint",
+      "bytes": 178,
+      "sha256": "d36b74c4b4b71361a5bdf5a06f7589940e2253080747d5c5d08122540b7c27bf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_text/config.json",
+      "relative": "checkpoints/torgo/loso/M02/stage1_text/config.json",
+      "kind": "checkpoint",
+      "bytes": 2628,
+      "sha256": "0997c175f421d74fdfed6b666f3553e36dfbb2f30bd09668b897cee33ad721a6"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_text/model.safetensors",
+      "relative": "checkpoints/torgo/loso/M02/stage1_text/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1262003424,
+      "sha256": "6c8e580d9a7556dace482febc36aa9e71f8d9b1bd66870eae2c58ec9e90e61a9"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_text/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/M02/stage1_text/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/config.json",
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/config.json",
+      "kind": "checkpoint",
+      "bytes": 2518,
+      "sha256": "8ffc67867ad3393564e64f935877c639bd7815e44022691e0d079d9bd4573fae"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/maskgct_phone_vocab.json",
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/model.safetensors",
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1263364640,
+      "sha256": "10c25ff46f82ba96a6449e030ec051db29e98840129fa7b922e636492b1b8476"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/vocab.json",
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/cosyvoice/stage2/model.pt",
+      "relative": "checkpoints/torgo/loso/M02/cosyvoice/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "e84b39dc8fc74464ac74ce97b41bc238e9dc1910b8778602e7655699beab71fe"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/cosyvoice/stage3/model.pt",
+      "relative": "checkpoints/torgo/loso/M02/cosyvoice/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "1dfaa078427eb51f315eb5e1c56ea3d3e851cccdb988cebbaa6e817418c4a3a4"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/unit_based/final_model.pt",
+      "relative": "checkpoints/torgo/loso/M02/unit_based/final_model.pt",
+      "kind": "checkpoint",
+      "bytes": 692660092,
+      "sha256": "a9cd7ccbb841b6abccb3d9af0391f4b11341629a9cec783c157a4dfda429c6b0"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/flow_matching/last.pt",
+      "relative": "checkpoints/torgo/loso/M02/flow_matching/last.pt",
+      "kind": "checkpoint",
+      "bytes": 141773038,
+      "sha256": "245f5087f486431f7c4b6c7063a9e63e26667e7be61a4a6157d0ce76ced0097d"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/asr_tts/lora/adapter.pt",
+      "relative": "checkpoints/torgo/loso/M02/asr_tts/lora/adapter.pt",
+      "kind": "checkpoint",
+      "bytes": 18970334,
+      "sha256": "3498fe5f7f40486bbd5071d49873d6ab359bb43238ee6aaf9211b286bb036585"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/asr_tts/lora/adapter_config.json",
+      "relative": "checkpoints/torgo/loso/M02/asr_tts/lora/adapter_config.json",
+      "kind": "checkpoint",
+      "bytes": 178,
+      "sha256": "d36b74c4b4b71361a5bdf5a06f7589940e2253080747d5c5d08122540b7c27bf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_text/config.json",
+      "relative": "checkpoints/torgo/loso/M04/stage1_text/config.json",
+      "kind": "checkpoint",
+      "bytes": 2628,
+      "sha256": "132658e167a5de7d889baccb3694a93fa432e1ee6e87bcca8ede530475c3910b"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_text/model.safetensors",
+      "relative": "checkpoints/torgo/loso/M04/stage1_text/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1262003424,
+      "sha256": "9ca436e4f4a6800813ed79246d2e84fee8b3126ea150f8182246a6aa291444ba"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_text/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/M04/stage1_text/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/config.json",
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/config.json",
+      "kind": "checkpoint",
+      "bytes": 2518,
+      "sha256": "8ffc67867ad3393564e64f935877c639bd7815e44022691e0d079d9bd4573fae"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/maskgct_phone_vocab.json",
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/model.safetensors",
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 1263364640,
+      "sha256": "17d87bd013854f4d22191c5cf5327f478bc623e4b3410f59ad1afa1110825d7a"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/preprocessor_config.json",
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/vocab.json",
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/cosyvoice/stage2/model.pt",
+      "relative": "checkpoints/torgo/loso/M04/cosyvoice/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "6c9b99951580fce48fafc9401df74450c43a50329777831393a5080689b5f498"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/cosyvoice/stage3/model.pt",
+      "relative": "checkpoints/torgo/loso/M04/cosyvoice/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649983,
+      "sha256": "8761e1ef4d30b963f0cc23b45e6f6c11012933c36464f028612221d0dab8380c"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/unit_based/final_model.pt",
+      "relative": "checkpoints/torgo/loso/M04/unit_based/final_model.pt",
+      "kind": "checkpoint",
+      "bytes": 692660092,
+      "sha256": "fdccb68369f1d57256daff7c15e6be5d7c2fe81c515a1355d42ae940b5f46e48"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/flow_matching/last.pt",
+      "relative": "checkpoints/torgo/loso/M04/flow_matching/last.pt",
+      "kind": "checkpoint",
+      "bytes": 141773038,
+      "sha256": "07aba7b060148b93b4fdd4947eea4a1995a85c3066a99fabd8ee306b85b33bc9"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/asr_tts/lora/adapter.pt",
+      "relative": "checkpoints/torgo/loso/M04/asr_tts/lora/adapter.pt",
+      "kind": "checkpoint",
+      "bytes": 18970334,
+      "sha256": "666a9c292975e343a89d84a2124d596e71cc620744fe8d3fe5a3c4a1c09952ae"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/asr_tts/lora/adapter_config.json",
+      "relative": "checkpoints/torgo/loso/M04/asr_tts/lora/adapter_config.json",
+      "kind": "checkpoint",
+      "bytes": 178,
+      "sha256": "d36b74c4b4b71361a5bdf5a06f7589940e2253080747d5c5d08122540b7c27bf"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/CosyVoice-BlankEN/config.json",
+      "relative": "pretrained/cosyvoice2/CosyVoice-BlankEN/config.json",
+      "kind": "pretrained",
+      "bytes": 659,
+      "sha256": "168aa1bd401abc3bc262ba15ba4e499627a8b4e006e9d050b47c22de20660185"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/CosyVoice-BlankEN/generation_config.json",
+      "relative": "pretrained/cosyvoice2/CosyVoice-BlankEN/generation_config.json",
+      "kind": "pretrained",
+      "bytes": 242,
+      "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/CosyVoice-BlankEN/merges.txt",
+      "relative": "pretrained/cosyvoice2/CosyVoice-BlankEN/merges.txt",
+      "kind": "pretrained",
+      "bytes": 1402109,
+      "sha256": "ac8ff86a72bee70828fbc1119bc4398c6f3a9a6e490d7b0dbe917be025478bd0"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/CosyVoice-BlankEN/model.safetensors",
+      "relative": "pretrained/cosyvoice2/CosyVoice-BlankEN/model.safetensors",
+      "kind": "pretrained",
+      "bytes": 988097824,
+      "sha256": "130282af0dfa9fe5840737cc49a0d339d06075f83c5a315c3372c9a0740d0b96"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/CosyVoice-BlankEN/tokenizer_config.json",
+      "relative": "pretrained/cosyvoice2/CosyVoice-BlankEN/tokenizer_config.json",
+      "kind": "pretrained",
+      "bytes": 1287,
+      "sha256": "482bd979881423375ca5414e4e0d94cd7c5349dbb17fffd46b4d36d71e62a1bc"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/CosyVoice-BlankEN/vocab.json",
+      "relative": "pretrained/cosyvoice2/CosyVoice-BlankEN/vocab.json",
+      "kind": "pretrained",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/campplus.onnx",
+      "relative": "pretrained/cosyvoice2/campplus.onnx",
+      "kind": "pretrained",
+      "bytes": 28303423,
+      "sha256": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/configuration.json",
+      "relative": "pretrained/cosyvoice2/configuration.json",
+      "kind": "pretrained",
+      "bytes": 47,
+      "sha256": "c502b6328c67638b401df8dd05de89e9e8d1cff9cd0ada10dfbdbe13556c20de"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/cosyvoice2.yaml",
+      "relative": "pretrained/cosyvoice2/cosyvoice2.yaml",
+      "kind": "pretrained",
+      "bytes": 7330,
+      "sha256": "0af2c0d010c477187c39f3e8fd5f1ae2e4e6f90ad03ba37c10ed6c6a87b05959"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/flow.cache.pt",
+      "relative": "pretrained/cosyvoice2/flow.cache.pt",
+      "kind": "pretrained",
+      "bytes": 450496991,
+      "sha256": "3ebde248652c6eed855e08bb6a263af3847039a1361f8019bdb27f5f680a1dc4"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/flow.decoder.estimator.fp32.onnx",
+      "relative": "pretrained/cosyvoice2/flow.decoder.estimator.fp32.onnx",
+      "kind": "pretrained",
+      "bytes": 286317026,
+      "sha256": "cd54e4281701e6630730da64502d77b7e8b6e5c057cca65128bffb50f85cbf98"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/flow.pt",
+      "relative": "pretrained/cosyvoice2/flow.pt",
+      "kind": "pretrained",
+      "bytes": 450575567,
+      "sha256": "ff4c2f867674411e0a08cee702996df13fa67c1cd864c06108da88d16d088541"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/hift.pt",
+      "relative": "pretrained/cosyvoice2/hift.pt",
+      "kind": "pretrained",
+      "bytes": 83390254,
+      "sha256": "3386cc880324d4e98e05987b99107f49e40ed925b8ecc87c1f4939432d429879"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/llm.pt",
+      "relative": "pretrained/cosyvoice2/llm.pt",
+      "kind": "pretrained",
+      "bytes": 2023316821,
+      "sha256": "b144ef55b51ce8cfb79a73c90dbba0bdaba4e451c0ebcfab20f769264f84a608"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/speech_tokenizer_v2.batch.onnx",
+      "relative": "pretrained/cosyvoice2/speech_tokenizer_v2.batch.onnx",
+      "kind": "pretrained",
+      "bytes": 496095794,
+      "sha256": "5b45a98572ed21e3a3ebf50201f3020567f7db40e9a57509b790b2982f5c07b7"
+    },
+    {
+      "source": "maskgct_whisper_s2a/pretrained_models/CosyVoice2-0.5B/speech_tokenizer_v2.onnx",
+      "relative": "pretrained/cosyvoice2/speech_tokenizer_v2.onnx",
+      "kind": "pretrained",
+      "bytes": 496082973,
+      "sha256": "d43342aa12163a80bf07bffb94c9de2e120a8df2f9917cd2f642e7f4219c6f71"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/config.json",
+      "relative": "pretrained/qwen3_tts/config.json",
+      "kind": "pretrained",
+      "bytes": 4494,
+      "sha256": "2e714c787c8edb98b05432685cddb634add2de4d4e645f653d68251ef72ba011"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/generation_config.json",
+      "relative": "pretrained/qwen3_tts/generation_config.json",
+      "kind": "pretrained",
+      "bytes": 245,
+      "sha256": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/merges.txt",
+      "relative": "pretrained/qwen3_tts/merges.txt",
+      "kind": "pretrained",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/model.safetensors",
+      "relative": "pretrained/qwen3_tts/model.safetensors",
+      "kind": "pretrained",
+      "bytes": 1829344272,
+      "sha256": "180b3b10eb1c9f1b4db7806d5475bae3071c0243c299d49926bab1da3b6946f6"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/preprocessor_config.json",
+      "relative": "pretrained/qwen3_tts/preprocessor_config.json",
+      "kind": "pretrained",
+      "bytes": 127,
+      "sha256": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/config.json",
+      "relative": "pretrained/qwen3_tts/speech_tokenizer/config.json",
+      "kind": "pretrained",
+      "bytes": 2336,
+      "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/configuration.json",
+      "relative": "pretrained/qwen3_tts/speech_tokenizer/configuration.json",
+      "kind": "pretrained",
+      "bytes": 76,
+      "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/model.safetensors",
+      "relative": "pretrained/qwen3_tts/speech_tokenizer/model.safetensors",
+      "kind": "pretrained",
+      "bytes": 682293092,
+      "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/preprocessor_config.json",
+      "relative": "pretrained/qwen3_tts/speech_tokenizer/preprocessor_config.json",
+      "kind": "pretrained",
+      "bytes": 234,
+      "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/tokenizer_config.json",
+      "relative": "pretrained/qwen3_tts/tokenizer_config.json",
+      "kind": "pretrained",
+      "bytes": 7344,
+      "sha256": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670"
+    },
+    {
+      "source": "pretrained_models/Qwen3-TTS-12Hz-0.6B-Base/vocab.json",
+      "relative": "pretrained/qwen3_tts/vocab.json",
+      "kind": "pretrained",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/checkpoints/pretrained/Amphion_VALLE_V2/speechtokenizer_hubert_avg/SpeechTokenizer.pt",
+      "relative": "pretrained/valle_v2/speechtokenizer_hubert_avg/SpeechTokenizer.pt",
+      "kind": "pretrained",
+      "bytes": 481906997,
+      "sha256": "d04593b6c9a4b475f91ca481141a6ef5b23e6ac112f347dd2b2717f193c1c728"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/checkpoints/pretrained/Amphion_VALLE_V2/speechtokenizer_hubert_avg/config.json",
+      "relative": "pretrained/valle_v2/speechtokenizer_hubert_avg/config.json",
+      "kind": "pretrained",
+      "bytes": 906,
+      "sha256": "ea343ad69ca7e70c8febf8fc4cda683b1c4b1c36709e5e577936ffb05d62e6eb"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/checkpoints/pretrained/Amphion_VALLE_V2/valle_ar.bin",
+      "relative": "pretrained/valle_v2/valle_ar.bin",
+      "kind": "pretrained",
+      "bytes": 1084876057,
+      "sha256": "0ee9f1155ed298c73a7db6f2c724699cd1435486ebcaa012f28ec4cef0ba9b30"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/checkpoints/pretrained/Amphion_VALLE_V2/valle_nar.bin",
+      "relative": "pretrained/valle_v2/valle_nar.bin",
+      "kind": "pretrained",
+      "bytes": 1290942621,
+      "sha256": "ccffe90b4c930415067aefb326a4736972810c9730cc9204c1db6417ec8e1e9b"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/third_party/TokAN/checkpoints/default/arlm.pt",
+      "relative": "pretrained/tokan/arlm.pt",
+      "kind": "pretrained",
+      "bytes": 689515631,
+      "sha256": "98385e9594873ef0098fe422b0dd6824adc79fc962afc35785dffe91839dfdfd"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/third_party/TokAN/checkpoints/default/hift.pt",
+      "relative": "pretrained/tokan/hift.pt",
+      "kind": "pretrained",
+      "bytes": 83364158,
+      "sha256": "1d4af0d661a416c69544eec83ff9c070dc80c37ee53ef44af3a37d910c95bc21"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/third_party/TokAN/checkpoints/default/quantizer.pt",
+      "relative": "pretrained/tokan/quantizer.pt",
+      "kind": "pretrained",
+      "bytes": 393163551,
+      "sha256": "9492e6880ac212bdd9c2dfc4b395016c0651a450c5e0e351eb43724e590c9863"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/third_party/TokAN/checkpoints/default/tokan.model-only.yaml",
+      "relative": "pretrained/tokan/tokan.model-only.yaml",
+      "kind": "pretrained",
+      "bytes": 6082,
+      "sha256": "63280ebc0d0ad68730e780a11cca927e0890e2164ba966424caf9a4580fc8f45"
+    },
+    {
+      "source": "GPT-SoVITS/GPT_SoVITS/pretrained_models/chinese-hubert-base/config.json",
+      "relative": "pretrained/gpt_sovits/chinese-hubert-base/config.json",
+      "kind": "pretrained",
+      "bytes": 1449,
+      "sha256": "c3e5060a1277e0f078cc6be9da4528a605dba6ece93018981fe2c820e5c7b103"
+    },
+    {
+      "source": "GPT-SoVITS/GPT_SoVITS/pretrained_models/chinese-hubert-base/preprocessor_config.json",
+      "relative": "pretrained/gpt_sovits/chinese-hubert-base/preprocessor_config.json",
+      "kind": "pretrained",
+      "bytes": 212,
+      "sha256": "dcd684124d06722947939d41ea6ae58dbf10968c60a11a29f23ddc602c64a29b"
+    },
+    {
+      "source": "GPT-SoVITS/GPT_SoVITS/pretrained_models/chinese-hubert-base/pytorch_model.bin",
+      "relative": "pretrained/gpt_sovits/chinese-hubert-base/pytorch_model.bin",
+      "kind": "pretrained",
+      "bytes": 188811417,
+      "sha256": "24164f129c66499d1346e2aa55f183250c223161ec2770c0da3d3b08cf432d3c"
+    },
+    {
+      "source": "GPT-SoVITS/GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/t2s.ckpt",
+      "relative": "pretrained/gpt_sovits/gsv-v2final-pretrained/t2s.ckpt",
+      "kind": "pretrained",
+      "bytes": 155315150,
+      "sha256": "732f94e63b148066e24c7f9d2637f3374083e637635f07fbdb695dee20ddbe1f"
+    },
+    {
+      "source": "GPT-SoVITS/GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/sovits.pth",
+      "relative": "pretrained/gpt_sovits/gsv-v2final-pretrained/sovits.pth",
+      "kind": "pretrained",
+      "bytes": 106035259,
+      "sha256": "924fdccaa3c574bf139c25c9759aa1ed3b3f99e19a7c529ee996c2bc17663695"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/checkpoints/whisper_medium_base/medium.pt",
+      "relative": "pretrained/whisper_medium/medium.pt",
+      "kind": "pretrained",
+      "bytes": 1528008539,
+      "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/checkpoints/reward_whisper/small.pt",
+      "relative": "pretrained/whisper_reward/small.pt",
+      "kind": "pretrained",
+      "bytes": 483617219,
+      "sha256": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/checkpoints/piper_en_US_lessac_medium/en_US-lessac-medium.onnx",
+      "relative": "pretrained/piper_en/en_US-lessac-medium.onnx",
+      "kind": "pretrained",
+      "bytes": 63201294,
+      "sha256": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/checkpoints/piper_en_US_lessac_medium/en_US-lessac-medium.onnx.json",
+      "relative": "pretrained/piper_en/en_US-lessac-medium.onnx.json",
+      "kind": "pretrained",
+      "bytes": 4885,
+      "sha256": "efe19c417bed055f2d69908248c6ba650fa135bc868b0e6abb3da181dab690a0"
+    },
+    {
+      "source": "CP-DSR/assets/piper/zh_CN-chaowen-medium/probe.wav",
+      "relative": "pretrained/piper_zh/probe.wav",
+      "kind": "pretrained",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "CP-DSR/assets/piper/zh_CN-chaowen-medium/zh_CN-chaowen-medium.onnx",
+      "relative": "pretrained/piper_zh/zh_CN-chaowen-medium.onnx",
+      "kind": "pretrained",
+      "bytes": 63221984,
+      "sha256": "820d64ac16048fbcf38dd0823d37fab5f5e0c2bd71b01ca5a50f553fac19e746"
+    },
+    {
+      "source": "CP-DSR/assets/piper/zh_CN-chaowen-medium/zh_CN-chaowen-medium.onnx.json",
+      "relative": "pretrained/piper_zh/zh_CN-chaowen-medium.onnx.json",
+      "kind": "pretrained",
+      "bytes": 2927,
+      "sha256": "a6bb2caafa0645642f13cbf7e2f6fbbb16fded66e51109fc26d622f6472fa16f"
+    },
+    {
+      "source": "CP-DSR/baselines/ez_vc_torgo/assets/bigvgan_16khz/bigvgan_generator.pt",
+      "relative": "pretrained/bigvgan_16khz/bigvgan_generator.pt",
+      "kind": "pretrained",
+      "bytes": 427203534,
+      "sha256": "325744f2a7c3442bf8d800349dff89b70c5fad20170fffa709a26ae2449a4bfe"
+    },
+    {
+      "source": "CP-DSR/baselines/ez_vc_torgo/assets/bigvgan_16khz/config.json",
+      "relative": "pretrained/bigvgan_16khz/config.json",
+      "kind": "pretrained",
+      "bytes": 1014,
+      "sha256": "52276ef1fd83019c16a8104e88fcafd784944ead0bb7f927c5e56eb5f99186a2"
+    },
+    {
+      "source": "models/wavlm-large/config.json",
+      "relative": "pretrained/wavlm_large/config.json",
+      "kind": "pretrained",
+      "bytes": 2222,
+      "sha256": "a3d8fe831aaf63d725b54a8ac36f3549cd4365c5086774b2c89cabbc6f9e129d"
+    },
+    {
+      "source": "models/wavlm-large/preprocessor_config.json",
+      "relative": "pretrained/wavlm_large/preprocessor_config.json",
+      "kind": "pretrained",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "source": "models/wavlm-large/pytorch_model.bin",
+      "relative": "pretrained/wavlm_large/pytorch_model.bin",
+      "kind": "pretrained",
+      "bytes": 1261990257,
+      "sha256": "fdee460e529396ddb2f8c8e8ce0ad74cfb747b726bc6f612e666c7c1e1963c9d"
+    },
+    {
+      "source": "CP-DSR/experiments/CDSD_CosyVoice/wenet_home/.wenet/wenetspeech/final.pt",
+      "relative": "pretrained/wenetspeech/final.pt",
+      "kind": "pretrained",
+      "bytes": 490416501,
+      "sha256": "5bb80e78fae3e2780cc3b75f19d2b2295eeee0ffeef7732bc9bd424ab126d0dd"
+    },
+    {
+      "source": "CP-DSR/experiments/CDSD_CosyVoice/wenet_home/.wenet/wenetspeech/train.yaml",
+      "relative": "pretrained/wenetspeech/train.yaml",
+      "kind": "pretrained",
+      "bytes": 2207,
+      "sha256": "8a35ec54d59564a672ea102a18f4d6899f9241501dfe2988cb7ff0f5b51b3985"
+    },
+    {
+      "source": "CP-DSR/experiments/CDSD_CosyVoice/wenet_home/.wenet/wenetspeech/units.txt",
+      "relative": "pretrained/wenetspeech/units.txt",
+      "kind": "pretrained",
+      "bytes": 48691,
+      "sha256": "5d73bfe9bc4f70c66357e491afff48f3d1b5a8e682310d58fff2274ece0086a4"
+    },
+    {
+      "source": "maskgct_whisper_s2a/baselines/flow_matching_dsr_paperfaithful_v2/units_wavlm_l21_k512_libri_no_vad_16k_fixed/wavlm_large_l21_k512.joblib",
+      "relative": "pretrained/flow_units/wavlm_large_l21_k512.joblib",
+      "kind": "pretrained",
+      "bytes": 10873951,
+      "sha256": "558d7f6b7d7ae2de6835262a81b44ace955b6bcbfae6e3bfde7fbd740ffd322a"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/utmos22_strong.pt",
+      "relative": "pretrained/metrics/utmos22_strong.pt",
+      "kind": "pretrained",
+      "bytes": 411179119,
+      "sha256": "38aa51ab79e2a4e09a1449758a4b37e9cbb2e8235a49662a732d33a9ba1e9bff"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wavlm_ecapa.pt",
+      "relative": "pretrained/metrics/wavlm_ecapa.pt",
+      "kind": "pretrained",
+      "bytes": 1301926579,
+      "sha256": "51f07e3b94d9e0262a6a675ef5a087be3dd09e8c62e9d886827f44f82fe7f94b"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wavlm_large_s3prl.pt",
+      "relative": "pretrained/metrics/wavlm_large_s3prl.pt",
+      "kind": "pretrained",
+      "bytes": 1261965425,
+      "sha256": "6fb4b3c3e6aa567f0a997b30855859cb81528ee8078802af439f7b2da0bf100f"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wav2vec2-lv-60-espeak-cv-ft/config.json",
+      "relative": "pretrained/metrics/wav2vec2-lv-60-espeak-cv-ft/config.json",
+      "kind": "pretrained",
+      "bytes": 1856,
+      "sha256": "4609fb49b7e1d28aecb2840da1926c40bd915bc6f1120a940afacf7159bbfb13"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wav2vec2-lv-60-espeak-cv-ft/pytorch_model.bin",
+      "relative": "pretrained/metrics/wav2vec2-lv-60-espeak-cv-ft/pytorch_model.bin",
+      "kind": "pretrained",
+      "bytes": 1263535127,
+      "sha256": "3173bde9e9ce490fa0f989e413c42f25bc1820c020adc1e6b9b87025b3cfcc5e"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wav2vec2-lv-60-espeak-cv-ft/vocab.json",
+      "relative": "pretrained/metrics/wav2vec2-lv-60-espeak-cv-ft/vocab.json",
+      "kind": "pretrained",
+      "bytes": 4637,
+      "sha256": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wav2vec2-lv-60-espeak-cv-ft/tokenizer_config.json",
+      "relative": "pretrained/metrics/wav2vec2-lv-60-espeak-cv-ft/tokenizer_config.json",
+      "kind": "pretrained",
+      "bytes": 321,
+      "sha256": "1273ec458332cc55226ec596904bae811420755ace7e5d69462b61c4f480b457"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wav2vec2-lv-60-espeak-cv-ft/special_tokens_map.json",
+      "relative": "pretrained/metrics/wav2vec2-lv-60-espeak-cv-ft/special_tokens_map.json",
+      "kind": "pretrained",
+      "bytes": 85,
+      "sha256": "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675"
+    },
+    {
+      "source": "TORGO_PATIENT_VOICE_EVAL/metric_assets/wav2vec2-lv-60-espeak-cv-ft/preprocessor_config.json",
+      "relative": "pretrained/metrics/wav2vec2-lv-60-espeak-cv-ft/preprocessor_config.json",
+      "kind": "pretrained",
+      "bytes": 212,
+      "sha256": "a2254a5b58f72cd4de3632f8eee64f3f098b7c1402128d2f419e7d00ae13e335"
+    },
+    {
+      "source": "maskgct_whisper_s2a/ckpt_prefix_base/init_adapt.pt",
+      "relative": "pretrained/cpdsr_init/init_adapt.pt",
+      "kind": "pretrained",
+      "bytes": 55650805,
+      "sha256": "9cdd683b45d209f00937328c4cad8878890c12f525532c75dfcbfebf61d5ac94"
+    },
+    {
+      "source": "models/stt_en_jasper10x5dr.nemo",
+      "relative": "pretrained/jasper/stt_en_jasper10x5dr.nemo",
+      "kind": "pretrained",
+      "bytes": 1235526026,
+      "sha256": "443a7d7956658881104b387e52e00857aaac9f3f4081df6250e6bc074afb3b35"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/assets/whisper/medium.pt",
+      "relative": "pretrained/openai_whisper/medium.pt",
+      "kind": "pretrained",
+      "bytes": 1528008539,
+      "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/cosyvoice/ablations/full/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/cosyvoice/ablations/full/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55649791,
+      "sha256": "bc749f67d7e48831f283611113557230112ffd2ff9f25693ac96e08e04117bb5"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/cosyvoice/ablations/hard_label/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/cosyvoice/ablations/hard_label/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55782076,
+      "sha256": "43bfc488d5291ea149728dd09f66462f817e7e48527e53dc8a277273fcda1b16"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/cosyvoice/ablations/no_gen_ctc/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/cosyvoice/ablations/no_gen_ctc/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55545983,
+      "sha256": "23ed53c0a04019fdda8d388bfc8213406a5a44e2d9895cb353352aeddb1c146e"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/cosyvoice/ablations/posterior/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/cosyvoice/ablations/posterior/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55782076,
+      "sha256": "f83d667a1be5a65ca31e631335427fa0a1679cac70d9088a0ee3a430df9e9bad"
+    },
+    {
+      "source": "CP-DSR/checkpoints/torgo/utterance_heldout/cosyvoice/ablations/uniform/model.pt",
+      "relative": "checkpoints/torgo/utterance_heldout/cosyvoice/ablations/uniform/model.pt",
+      "kind": "checkpoint",
+      "bytes": 55650685,
+      "sha256": "cb755fe5c241a8db827987aa9f040b925aa940a863810f570906ba5b64079c10"
+    },
+    {
+      "relative": "checkpoints/cdsd/cosyvoice/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/cdsd/cosyvoice/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 86860031,
+      "sha256": "ee94971159454ea18a240e37a6c7efda0810a9a20b9c44806775f0b9c5866426"
+    },
+    {
+      "relative": "checkpoints/cdsd/cosyvoice/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/cdsd/cosyvoice/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 86860095,
+      "sha256": "d39a3cdfcf2f249a262d80d1ec3930366b9e77e919b74d2ecd751a6aacbe9744"
+    },
+    {
+      "relative": "checkpoints/cdsd/stage1_text/config.json",
+      "source": "CP-DSR/checkpoints/cdsd/stage1_text/config.json",
+      "kind": "checkpoint",
+      "bytes": 2059,
+      "sha256": "e758b475c8dd30289ed9d323b24aee1e3415e574067b2f807e35c2ff743b85b6"
+    },
+    {
+      "relative": "checkpoints/cdsd/stage1_text/model.safetensors",
+      "source": "CP-DSR/checkpoints/cdsd/stage1_text/model.safetensors",
+      "kind": "checkpoint",
+      "bytes": 390908876,
+      "sha256": "0149e7de8a7371d486934a8026826f07cd6b593d436d91ff77bfe1a17a5d285a"
+    },
+    {
+      "relative": "checkpoints/cdsd/stage1_text/preprocessor_config.json",
+      "source": "CP-DSR/checkpoints/cdsd/stage1_text/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 257,
+      "sha256": "ebe74ffd72c55f28d671ae96f2a83c2958f1fda0e7eda4f78a33c95db3a94cd5"
+    },
+    {
+      "relative": "checkpoints/cdsd/stage1_text/special_tokens_map.json",
+      "source": "CP-DSR/checkpoints/cdsd/stage1_text/special_tokens_map.json",
+      "kind": "checkpoint",
+      "bytes": 98,
+      "sha256": "c98cd3c97ae0c147942850d0507e96cce36708f78fcf4daacc81b29b505f53ab"
+    },
+    {
+      "relative": "checkpoints/cdsd/stage1_text/tokenizer_config.json",
+      "source": "CP-DSR/checkpoints/cdsd/stage1_text/tokenizer_config.json",
+      "kind": "checkpoint",
+      "bytes": 1272,
+      "sha256": "e6d2203272a289c758807f2d7c46d3bd2aa9f02487a0cbdb2958193d050de3d7"
+    },
+    {
+      "relative": "checkpoints/cdsd/stage1_text/vocab.json",
+      "source": "CP-DSR/checkpoints/cdsd/stage1_text/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 64151,
+      "sha256": "f711f4bac3b32a48621a619bb9ee42bdca2bcb7998bef70551c6a964ce46d37a"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/gpt_sovits/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/gpt_sovits/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 367501013,
+      "sha256": "00378ab1f41b88d87ddd9b79894b233ae9ffdf4a7febcc9164e28d622da4c888"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/gpt_sovits/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/gpt_sovits/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 310516687,
+      "sha256": "f2ff363e1ce3e3da0399d4f6c4ed7e9c5ec00e617512a160663ad947f5021b03"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/qwen_tts/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/qwen_tts/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28894968,
+      "sha256": "84b0cf22392b2dd64c609b2c5a184a06071ff9219b27bdc68035f1a0dc1a638e"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/qwen_tts/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/qwen_tts/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28895992,
+      "sha256": "4257102cb607f73b22a4f82ee50b72384b789b017df6cc746ff66331c6784b39"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/smoke/preprocessor_config.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/smoke/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/stage1_phoneme/smoke/vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/stage1_phoneme/smoke/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/valle/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/valle/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1144425257,
+      "sha256": "784d41bfc706f7accac60675531a9fe4cb689347bb00b1a3a6d64fc60d09de6d"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/F01/valle/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/F01/valle/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1084861459,
+      "sha256": "5391fab010e3759d509db13cf5d8a90dc5347943b2ffed97af8be16b04227ae9"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/gpt_sovits/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/gpt_sovits/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 367501013,
+      "sha256": "cc30b22fe49e64e6eb51cae0fae99d4b38c80763981625fb671746d5b7d5e95b"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/gpt_sovits/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/gpt_sovits/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 310516687,
+      "sha256": "c718d6575274ac6a71bce7f3c635d51a05c30f3400f1739701c22cf3732fafce"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/qwen_tts/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/qwen_tts/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28894968,
+      "sha256": "c4c1852b90b30867f868d15bd76fd03ef5f6fd3d22f18b19038bd9848504d328"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/qwen_tts/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/qwen_tts/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28895992,
+      "sha256": "58ffa7bab4b86d08936a8f5dddcb2fb280baefcb8da8544a55b9be77968f4780"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/smoke/preprocessor_config.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/smoke/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/stage1_phoneme/smoke/vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/stage1_phoneme/smoke/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/valle/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/valle/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1144425257,
+      "sha256": "4d682d82d35c6dbd565ea14eea21514848b73cb2d517b37a11bfd870d1d5e3ca"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M01/valle/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M01/valle/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1084861459,
+      "sha256": "5e438518b9048cd6179a003b6c9c410a631b14b6e5f34395840f2274dae35bbc"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/gpt_sovits/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/gpt_sovits/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 367501013,
+      "sha256": "d9504da38fbdd81e963c92afb33845573e13a833666f1b4bedd3b4e63a9b119f"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/gpt_sovits/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/gpt_sovits/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 310516687,
+      "sha256": "5f1f271b0284b5fac2555afb7796b3bfebe655546806022685d02b70a0a65379"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/qwen_tts/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/qwen_tts/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28894968,
+      "sha256": "80e631bd9f239769d935afd46be770d5c2a93afa4d903eff8adbef6d437d5355"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/qwen_tts/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/qwen_tts/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28895992,
+      "sha256": "283a91d3d583a356371208b6a601c7cb1d5e4bd79815e5f2281c23545723d8e3"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/smoke/preprocessor_config.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/smoke/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/stage1_phoneme/smoke/vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/stage1_phoneme/smoke/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/valle/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/valle/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1144425257,
+      "sha256": "42ced5ee5e4bd66ecfc4623291e601fb85b0c6a41513618006e9e9286e9e194c"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M02/valle/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M02/valle/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1084861459,
+      "sha256": "64e1d57eca27de3cbb58128cb13c42644c209345ff99a581f7fe1cbb08b20387"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/gpt_sovits/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/gpt_sovits/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 367501013,
+      "sha256": "c253c45e59593f79bdf1fcb8235448b908e814ddc6cb052f3b71a4667ba0adc1"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/gpt_sovits/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/gpt_sovits/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 310516687,
+      "sha256": "b67242d7e478574c54457ec5e97d980d07fa0b361f0936c65b8a20f934d1bbb3"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/qwen_tts/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/qwen_tts/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28894968,
+      "sha256": "6f0ad757595c2d849ecbfa41c2518e6835368731937d4bc6495fa1ca0143c755"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/qwen_tts/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/qwen_tts/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 28895992,
+      "sha256": "8a5ba83fa320ac06dd4fa24dd56320dfa2b3e513ba37fa5f3208a2b90a382b9a"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/smoke/maskgct_phone_vocab.json",
+      "kind": "checkpoint",
+      "bytes": 6602,
+      "sha256": "01c770e5987ecdeaa227d39113607915f25d54e484f2e4a8eca6d43ad074cd22"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/smoke/preprocessor_config.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/smoke/preprocessor_config.json",
+      "kind": "checkpoint",
+      "bytes": 214,
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/stage1_phoneme/smoke/vocab.json",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/stage1_phoneme/smoke/vocab.json",
+      "kind": "checkpoint",
+      "bytes": 5796,
+      "sha256": "c19c7b4be0cb73a6ba191efbc3ce84a1d4b74fcb629c9ac7a466a4433707f5fb"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/valle/stage2/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/valle/stage2/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1144425257,
+      "sha256": "ffd1a24bbbdb0f8a6b04b31c94a06203d508954f01a24776492a96d906c26b3c"
+    },
+    {
+      "relative": "checkpoints/torgo/loso/M04/valle/stage3/model.pt",
+      "source": "CP-DSR/checkpoints/torgo/loso/M04/valle/stage3/model.pt",
+      "kind": "checkpoint",
+      "bytes": 1084861459,
+      "sha256": "9a71c20298866a97be2bc778490372b277bd7786c04608716da279972e4ef6a4"
+    }
+  ]
+}

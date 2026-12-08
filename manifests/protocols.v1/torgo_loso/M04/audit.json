@@ -1,0 +1,23 @@
+{
+  "fold": "M04",
+  "input_md5": {
+    "train_stage1": "9f456dd7b8749537fdeb412e54fc8f75",
+    "train_stage2": "9f456dd7b8749537fdeb412e54fc8f75",
+    "train_stage3": "814e5ee891d0f9bfbf7564191820de37",
+    "test": "e8e49cc44663b94809cc175a00fb2d88",
+    "test_headmic": "e8e49cc44663b94809cc175a00fb2d88",
+    "dev": "d8f06610f4501a9483d2b29cf0178e70",
+    "train_monitor64": "d8f06610f4501a9483d2b29cf0178e70",
+    "train_monitor100": "d8f06610f4501a9483d2b29cf0178e70"
+  },
+  "output_md5": {
+    "train_stage1": "9f456dd7b8749537fdeb412e54fc8f75",
+    "train_stage2": "9f456dd7b8749537fdeb412e54fc8f75",
+    "train_stage3": "814e5ee891d0f9bfbf7564191820de37",
+    "test": "e8e49cc44663b94809cc175a00fb2d88",
+    "test_headmic": "e8e49cc44663b94809cc175a00fb2d88",
+    "dev": "d8f06610f4501a9483d2b29cf0178e70",
+    "train_monitor64": "d8f06610f4501a9483d2b29cf0178e70",
+    "train_monitor100": "d8f06610f4501a9483d2b29cf0178e70"
+  }
+}

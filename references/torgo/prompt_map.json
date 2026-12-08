@@ -1,0 +1,178 @@
+[
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "F01",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F01/Session1/wav_headMic/0116.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/b1add8ebfe470b82.wav",
+      "text": "TWICE EACH DAY HE PLAYS SKILLFULLY AND WITH ZEST UPON OUR SMALL ORGAN",
+      "text_norm": "TWICE EACH DAY HE PLAYS SKILLFULLY AND WITH ZEST UPON OUR SMALL ORGAN"
+    },
+    "audio": "references/torgo/piper/b1add8ebfe470b82.wav"
+  },
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "F03",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F03/Session3/wav_headMic/0047.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+      "text_norm": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES"
+    },
+    "audio": "references/torgo/piper/eaebbd4cf4c143c7.wav"
+  },
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "F04",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F04/Session2/wav_headMic/0115.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+      "text_norm": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES"
+    },
+    "audio": "references/torgo/piper/eaebbd4cf4c143c7.wav"
+  },
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "M01",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M01/Session2_3/wav_headMic/0165.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+      "text_norm": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES"
+    },
+    "audio": "references/torgo/piper/eaebbd4cf4c143c7.wav"
+  },
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "M02",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M02/Session2/wav_headMic/0134.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+      "text_norm": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES"
+    },
+    "audio": "references/torgo/piper/eaebbd4cf4c143c7.wav"
+  },
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "M03",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M03/Session2/wav_headMic/0344.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+      "text_norm": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES"
+    },
+    "audio": "references/torgo/piper/eaebbd4cf4c143c7.wav"
+  },
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "M04",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M04/Session2/wav_headMic/0282.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+      "text_norm": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES"
+    },
+    "audio": "references/torgo/piper/eaebbd4cf4c143c7.wav"
+  },
+  {
+    "method": "gpt_sovits_ctc",
+    "speaker": "M05",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M05/Session2/wav_headMic/0186.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+      "text_norm": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES"
+    },
+    "audio": "references/torgo/piper/eaebbd4cf4c143c7.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "F01",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F01/Session1/wav_headMic/0009.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/157181ffcabbeae5.wav",
+      "text": "PAT",
+      "text_norm": "PAT"
+    },
+    "audio": "references/torgo/piper/157181ffcabbeae5.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "F03",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F03/Session1/wav_headMic/0006.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/30bc63e62ad3cb63.wav",
+      "text": "STUBBLE",
+      "text_norm": "STUBBLE"
+    },
+    "audio": "references/torgo/piper/30bc63e62ad3cb63.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "F04",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F04/Session1/wav_arrayMic/0005.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/f0bd3c680787624d.wav",
+      "text": "FEE",
+      "text_norm": "FEE"
+    },
+    "audio": "references/torgo/piper/f0bd3c680787624d.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "M01",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M01/Session1/wav_headMic/0006.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/d07f5e6e74a88f1b.wav",
+      "text": "TRAIT",
+      "text_norm": "TRAIT"
+    },
+    "audio": "references/torgo/piper/d07f5e6e74a88f1b.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "M02",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M02/Session1/wav_headMic/0006.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/f4d071357c504787.wav",
+      "text": "GROW",
+      "text_norm": "GROW"
+    },
+    "audio": "references/torgo/piper/f4d071357c504787.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "M03",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M03/Session2/wav_headMic/0002.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/3dce1fce9ac06d13.wav",
+      "text": "NOW",
+      "text_norm": "NOW"
+    },
+    "audio": "references/torgo/piper/3dce1fce9ac06d13.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "M04",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M04/Session1/wav_arrayMic/0006.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/7547ffe7411acf91.wav",
+      "text": "SPARK",
+      "text_norm": "SPARK"
+    },
+    "audio": "references/torgo/piper/7547ffe7411acf91.wav"
+  },
+  {
+    "method": "VALL-E",
+    "speaker": "M05",
+    "row": {
+      "src": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M05/Session1/wav_headMic/0005.wav",
+      "tgt": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/maskgct_whisper_s2a/piper_tgt/92a64d34847ba3db.wav",
+      "text": "SWORE",
+      "text_norm": "SWORE"
+    },
+    "audio": "references/torgo/piper/92a64d34847ba3db.wav"
+  }
+]

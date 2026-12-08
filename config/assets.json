@@ -1,0 +1,2062 @@
+{
+  "assets": [
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/cache/loso_cosyvoice_sft_v2/F01/cosyvoice2_sft.yaml",
+      "relative": "config/recipes/loso/F01/cosyvoice2_sft.yaml",
+      "kind": "config",
+      "bytes": 5991,
+      "sha256": "83efb56f5e51eb99e644f02077f3d57887242d5866741b06374a4102dd7313a7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9645744,
+      "sha256": "6d7c6cdc38dfda13f3d67c708ae2f54cdb2b6dc5f7a4cd4682f27ed8552a576e"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/cache/loso_cosyvoice_sft_v2/M01/cosyvoice2_sft.yaml",
+      "relative": "config/recipes/loso/M01/cosyvoice2_sft.yaml",
+      "kind": "config",
+      "bytes": 5991,
+      "sha256": "83efb56f5e51eb99e644f02077f3d57887242d5866741b06374a4102dd7313a7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9031300,
+      "sha256": "e174791d4e2e3074263942788f322bf32fae5f154630d5fa18091ec337f6d717"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/cache/loso_cosyvoice_sft_v2/M02/cosyvoice2_sft.yaml",
+      "relative": "config/recipes/loso/M02/cosyvoice2_sft.yaml",
+      "kind": "config",
+      "bytes": 5991,
+      "sha256": "83efb56f5e51eb99e644f02077f3d57887242d5866741b06374a4102dd7313a7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9132435,
+      "sha256": "857b9bd8dbaced1a37d349d14e72ff49d3e00edddd01ae9edef21b9c2e446124"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/cache/loso_cosyvoice_sft_v2/M04/cosyvoice2_sft.yaml",
+      "relative": "config/recipes/loso/M04/cosyvoice2_sft.yaml",
+      "kind": "config",
+      "bytes": 5991,
+      "sha256": "83efb56f5e51eb99e644f02077f3d57887242d5866741b06374a4102dd7313a7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9746879,
+      "sha256": "d3f8a531a42857ee87b702442258cb618113db5b577a2cf482950c6797537669"
+    },
+    {
+      "source": "LibriTTS/LibriTTS/train-clean-100/103/1241/103_1241_000000_000001.wav",
+      "relative": "references/torgo/asr_cosyvoice_loso_prompt.wav",
+      "kind": "reference",
+      "bytes": 80204,
+      "sha256": "bd5d7feb8b886fdf68795ab141baddd082873cc3e99712d30fb08714d2341914"
+    },
+    {
+      "source": "CP-DSR/backbones/Qwen-TTS/assets/59d42fb4013c06d7.wav",
+      "relative": "references/torgo/qwen_fixed.wav",
+      "kind": "reference",
+      "bytes": 64690,
+      "sha256": "48eb8822256978c08cd652abdc8d1403ace07cb131669d33bbbdda3a924641f3"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/625c953f269ac19c.wav",
+      "relative": "references/torgo/loso_fixed.wav",
+      "kind": "reference",
+      "bytes": 109272,
+      "sha256": "f0559e7974b4ef65c2cca608f8dedc446cdea1180c77bdd92453f037566f211b"
+    },
+    {
+      "source": "CP-DSR/experiments/TORGO_CosyVoice/manifests/pairs_train_os_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train.jsonl",
+      "kind": "manifest",
+      "bytes": 113366070,
+      "sha256": "0f18a53b6625d15d7e155f4a84d10d416262aece80729af4a7c7aedc37748477"
+    },
+    {
+      "source": "CP-DSR/experiments/TORGO_CosyVoice/manifests/pairs_train_torgo_only.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 4159388,
+      "sha256": "79c90c116e2e038fa89c4c3868ad045af18f922148dac4cd549145a8b59a1cbb"
+    },
+    {
+      "source": "CP-DSR/experiments/TORGO_CosyVoice/manifests/pairs_val_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 443747,
+      "sha256": "33245ea7bd6fcea1df07a017a2989978b1161f40e660799f6f131fe30dacc427"
+    },
+    {
+      "source": "CP-DSR/experiments/TORGO_CosyVoice/manifests/pairs_val_torgo_path_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/test.jsonl",
+      "kind": "manifest",
+      "bytes": 128403,
+      "sha256": "7c5ef0974838b7ef631917feca0883deb01bece2bfac2a613d3a3467b3b9474f"
+    },
+    {
+      "source": "CP-DSR/backbones/gpt_sovits_ctc/manifests/pairs_train_os_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train.jsonl",
+      "kind": "manifest",
+      "bytes": 113366070,
+      "sha256": "0f18a53b6625d15d7e155f4a84d10d416262aece80729af4a7c7aedc37748477"
+    },
+    {
+      "source": "CP-DSR/backbones/gpt_sovits_ctc/manifests/pairs_train_torgo_only.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 4159388,
+      "sha256": "79c90c116e2e038fa89c4c3868ad045af18f922148dac4cd549145a8b59a1cbb"
+    },
+    {
+      "source": "CP-DSR/backbones/gpt_sovits_ctc/manifests/pairs_val_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 443747,
+      "sha256": "33245ea7bd6fcea1df07a017a2989978b1161f40e660799f6f131fe30dacc427"
+    },
+    {
+      "source": "CP-DSR/backbones/gpt_sovits_ctc/manifests/pairs_val_torgo_path_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/test.jsonl",
+      "kind": "manifest",
+      "bytes": 128403,
+      "sha256": "7c5ef0974838b7ef631917feca0883deb01bece2bfac2a613d3a3467b3b9474f"
+    },
+    {
+      "source": "CP-DSR/datasets/CDSD/manifests_piper/pairs_dev_cdsd_piper.jsonl",
+      "relative": "manifests/protocols.v1/cdsd/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 2966830,
+      "sha256": "c1626aff29eb0b48deb49d5b2be63ae36612553b57c19b9afac00a180d1dd510"
+    },
+    {
+      "source": "CP-DSR/datasets/CDSD/manifests_piper/pairs_test_cdsd_piper.jsonl",
+      "relative": "manifests/protocols.v1/cdsd/test.jsonl",
+      "kind": "manifest",
+      "bytes": 2969840,
+      "sha256": "0352ea11af95e0b4a39a2141d97f41cbe0f7c816e93dca0e962afc6566632c5b"
+    },
+    {
+      "source": "CP-DSR/datasets/CDSD/manifests_piper/pairs_train_cdsd_piper.jsonl",
+      "relative": "manifests/protocols.v1/cdsd/train.jsonl",
+      "kind": "manifest",
+      "bytes": 23752241,
+      "sha256": "9e855a19ce423e6d0394da25ee979d38e16e4422f5321bbbc374c8c68f35df89"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9645744,
+      "sha256": "6d7c6cdc38dfda13f3d67c708ae2f54cdb2b6dc5f7a4cd4682f27ed8552a576e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9645744,
+      "sha256": "6d7c6cdc38dfda13f3d67c708ae2f54cdb2b6dc5f7a4cd4682f27ed8552a576e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9031300,
+      "sha256": "e174791d4e2e3074263942788f322bf32fae5f154630d5fa18091ec337f6d717"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9031300,
+      "sha256": "e174791d4e2e3074263942788f322bf32fae5f154630d5fa18091ec337f6d717"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9132435,
+      "sha256": "857b9bd8dbaced1a37d349d14e72ff49d3e00edddd01ae9edef21b9c2e446124"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9132435,
+      "sha256": "857b9bd8dbaced1a37d349d14e72ff49d3e00edddd01ae9edef21b9c2e446124"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9746879,
+      "sha256": "d3f8a531a42857ee87b702442258cb618113db5b577a2cf482950c6797537669"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9746879,
+      "sha256": "d3f8a531a42857ee87b702442258cb618113db5b577a2cf482950c6797537669"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/assets/fixed_train_piper_reference.wav",
+      "relative": "references/torgo/unit_fixed.wav",
+      "kind": "reference",
+      "bytes": 64690,
+      "sha256": "48eb8822256978c08cd652abdc8d1403ace07cb131669d33bbbdda3a924641f3"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/b1add8ebfe470b82.wav",
+      "relative": "references/torgo/piper/b1add8ebfe470b82.wav",
+      "kind": "reference",
+      "bytes": 145310,
+      "sha256": "f76422c3742e158525b10a711ddccc883318c09ae19bd2ff8d2f5244deadc6fd"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/eaebbd4cf4c143c7.wav",
+      "relative": "references/torgo/piper/eaebbd4cf4c143c7.wav",
+      "kind": "reference",
+      "bytes": 180232,
+      "sha256": "65da4125a8a443c206ce0f9bba6c1d09f7019bef7c6a4e99d5e8ce95f55f8bc4"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/157181ffcabbeae5.wav",
+      "relative": "references/torgo/piper/157181ffcabbeae5.wav",
+      "kind": "reference",
+      "bytes": 27166,
+      "sha256": "85a5fe81ef3b471d96a0b58cf0231a8ff2cc84cc216475fb9bf7c3cdb66d4043"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/30bc63e62ad3cb63.wav",
+      "relative": "references/torgo/piper/30bc63e62ad3cb63.wav",
+      "kind": "reference",
+      "bytes": 17506,
+      "sha256": "62d77e6e04b2418b2941f9c51e225add7fc0c3ca2c31cdb15c36f42684d1fb7d"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/f0bd3c680787624d.wav",
+      "relative": "references/torgo/piper/f0bd3c680787624d.wav",
+      "kind": "reference",
+      "bytes": 18992,
+      "sha256": "2f9d75640d23c39c5552f02578eddd51557b42b79cd8cad5bddb3e1c96093a04"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/d07f5e6e74a88f1b.wav",
+      "relative": "references/torgo/piper/d07f5e6e74a88f1b.wav",
+      "kind": "reference",
+      "bytes": 16392,
+      "sha256": "3d706c021360cef9e2849273a186fbe461c4ddd70739ebaa16f60e2336e74f4d"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/f4d071357c504787.wav",
+      "relative": "references/torgo/piper/f4d071357c504787.wav",
+      "kind": "reference",
+      "bytes": 19736,
+      "sha256": "85e24669d00c36f3f8b0ad03f0fa1eb57ff2d9f6a59fcf365055b1db7dd4a9fc"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/3dce1fce9ac06d13.wav",
+      "relative": "references/torgo/piper/3dce1fce9ac06d13.wav",
+      "kind": "reference",
+      "bytes": 23080,
+      "sha256": "0d1314156218712cf0eeae0b44022a174539bddf489284adadbb7f87dca7dc5f"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/7547ffe7411acf91.wav",
+      "relative": "references/torgo/piper/7547ffe7411acf91.wav",
+      "kind": "reference",
+      "bytes": 20850,
+      "sha256": "5243d72dc7b5f817a19628523b71ab719c9a0b5c58df8ad7cde97866ee9990da"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/92a64d34847ba3db.wav",
+      "relative": "references/torgo/piper/92a64d34847ba3db.wav",
+      "kind": "reference",
+      "bytes": 21594,
+      "sha256": "cf424b629af3a43c66f28489484f44322eb857f466108aa66fde34f8274b852b"
+    },
+    {
+      "source": "CP-DSR/backbones/Qwen-TTS/manifests/pairs_train_os_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train.jsonl",
+      "kind": "manifest",
+      "bytes": 113366070,
+      "sha256": "0f18a53b6625d15d7e155f4a84d10d416262aece80729af4a7c7aedc37748477"
+    },
+    {
+      "source": "CP-DSR/backbones/Qwen-TTS/manifests/pairs_train_torgo_only.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 4159388,
+      "sha256": "79c90c116e2e038fa89c4c3868ad045af18f922148dac4cd549145a8b59a1cbb"
+    },
+    {
+      "source": "CP-DSR/backbones/Qwen-TTS/manifests/pairs_val_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 443747,
+      "sha256": "33245ea7bd6fcea1df07a017a2989978b1161f40e660799f6f131fe30dacc427"
+    },
+    {
+      "source": "CP-DSR/backbones/Qwen-TTS/manifests/pairs_val_torgo_path_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/test.jsonl",
+      "kind": "manifest",
+      "bytes": 128403,
+      "sha256": "7c5ef0974838b7ef631917feca0883deb01bece2bfac2a613d3a3467b3b9474f"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/manifests/pairs_train_os_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train.jsonl",
+      "kind": "manifest",
+      "bytes": 113366070,
+      "sha256": "0f18a53b6625d15d7e155f4a84d10d416262aece80729af4a7c7aedc37748477"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/manifests/pairs_train_torgo_only.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 4159388,
+      "sha256": "79c90c116e2e038fa89c4c3868ad045af18f922148dac4cd549145a8b59a1cbb"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/manifests/pairs_val_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 443747,
+      "sha256": "33245ea7bd6fcea1df07a017a2989978b1161f40e660799f6f131fe30dacc427"
+    },
+    {
+      "source": "CP-DSR/backbones/VALL-E/manifests/pairs_val_torgo_path_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/test.jsonl",
+      "kind": "manifest",
+      "bytes": 128403,
+      "sha256": "7c5ef0974838b7ef631917feca0883deb01bece2bfac2a613d3a3467b3b9474f"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/manifests/pairs_train_os_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train.jsonl",
+      "kind": "manifest",
+      "bytes": 113366070,
+      "sha256": "0f18a53b6625d15d7e155f4a84d10d416262aece80729af4a7c7aedc37748477"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/manifests/pairs_train_torgo_only.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 4159388,
+      "sha256": "79c90c116e2e038fa89c4c3868ad045af18f922148dac4cd549145a8b59a1cbb"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/manifests/pairs_val_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 443747,
+      "sha256": "33245ea7bd6fcea1df07a017a2989978b1161f40e660799f6f131fe30dacc427"
+    },
+    {
+      "source": "CP-DSR/baselines/Unit-based DSR/manifests/pairs_val_torgo_path_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/test.jsonl",
+      "kind": "manifest",
+      "bytes": 128403,
+      "sha256": "7c5ef0974838b7ef631917feca0883deb01bece2bfac2a613d3a3467b3b9474f"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/manifests/pairs_train_torgo_only.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 4159388,
+      "sha256": "79c90c116e2e038fa89c4c3868ad045af18f922148dac4cd549145a8b59a1cbb"
+    },
+    {
+      "source": "CP-DSR/baselines/ASR-TTS/manifests/pairs_val_torgo_path_filt04.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/test.jsonl",
+      "kind": "manifest",
+      "bytes": 128403,
+      "sha256": "7c5ef0974838b7ef631917feca0883deb01bece2bfac2a613d3a3467b3b9474f"
+    },
+    {
+      "source": "CosyVoice/asset/zero_shot_prompt.wav",
+      "relative": "references/cdsd/zero_shot_prompt.wav",
+      "kind": "reference",
+      "bytes": 334138,
+      "sha256": "c7b31d6dbe7cc6a716dded00550db5b50940bf209e424e4ad207b12e657c8ff6"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/pairs_train_official.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/train.jsonl",
+      "kind": "manifest",
+      "bytes": 62328502,
+      "sha256": "7b85c89dea42a21a9db52de40b28f9cb52ca9e78a45a7776d419944a08ee437d"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/pairs_train_official_stage1.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/train.jsonl",
+      "kind": "manifest",
+      "bytes": 62328502,
+      "sha256": "7b85c89dea42a21a9db52de40b28f9cb52ca9e78a45a7776d419944a08ee437d"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/pairs_train_uaframe.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/train.jsonl",
+      "kind": "manifest",
+      "bytes": 62328502,
+      "sha256": "7b85c89dea42a21a9db52de40b28f9cb52ca9e78a45a7776d419944a08ee437d"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/uaspeech_test_b2m4.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/test.jsonl",
+      "kind": "manifest",
+      "bytes": 458074,
+      "sha256": "fc9b04f678539c400c8b0cf0c8cd3a10396f709618e50414e612521cad3a3fe2"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/pairs_val_uaframe_m2.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 714278,
+      "sha256": "5b86a0a279b6199a11d71764500565552ba8767cda68ed1d6a69349a12e67539"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/uaspeech_val500.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 714278,
+      "sha256": "5b86a0a279b6199a11d71764500565552ba8767cda68ed1d6a69349a12e67539"
+    },
+    {
+      "source": "maskgct_whisper_s2a/piper_tgt/pairs_train_official_stage3_uadys_b1b3.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 13691967,
+      "sha256": "9b0f4c58f439b4fc47870ed090f4f372e304d26ab3c8daf587c6ad56bdeb90b8"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9645744,
+      "sha256": "6d7c6cdc38dfda13f3d67c708ae2f54cdb2b6dc5f7a4cd4682f27ed8552a576e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/F01/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "638e7578ec18c2c154178553cdb6d814ef073e62097abd67589f3c7a26adb649"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/F01/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "638e7578ec18c2c154178553cdb6d814ef073e62097abd67589f3c7a26adb649"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9645744,
+      "sha256": "6d7c6cdc38dfda13f3d67c708ae2f54cdb2b6dc5f7a4cd4682f27ed8552a576e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9645744,
+      "sha256": "6d7c6cdc38dfda13f3d67c708ae2f54cdb2b6dc5f7a4cd4682f27ed8552a576e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/F01/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "638e7578ec18c2c154178553cdb6d814ef073e62097abd67589f3c7a26adb649"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9031300,
+      "sha256": "e174791d4e2e3074263942788f322bf32fae5f154630d5fa18091ec337f6d717"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M01/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "7d80cbf3e69a9ad0fd9db517ddacb40c42a3163eadbaf9473054445d61dd24ce"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M01/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "7d80cbf3e69a9ad0fd9db517ddacb40c42a3163eadbaf9473054445d61dd24ce"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9031300,
+      "sha256": "e174791d4e2e3074263942788f322bf32fae5f154630d5fa18091ec337f6d717"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9031300,
+      "sha256": "e174791d4e2e3074263942788f322bf32fae5f154630d5fa18091ec337f6d717"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M01/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "7d80cbf3e69a9ad0fd9db517ddacb40c42a3163eadbaf9473054445d61dd24ce"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9132435,
+      "sha256": "857b9bd8dbaced1a37d349d14e72ff49d3e00edddd01ae9edef21b9c2e446124"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M02/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "0a64e013c0becb89a66ba222a97a8e6ddfbcfd562bc3dd22c0312784531625dc"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M02/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "0a64e013c0becb89a66ba222a97a8e6ddfbcfd562bc3dd22c0312784531625dc"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9132435,
+      "sha256": "857b9bd8dbaced1a37d349d14e72ff49d3e00edddd01ae9edef21b9c2e446124"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9132435,
+      "sha256": "857b9bd8dbaced1a37d349d14e72ff49d3e00edddd01ae9edef21b9c2e446124"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M02/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "0a64e013c0becb89a66ba222a97a8e6ddfbcfd562bc3dd22c0312784531625dc"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9746879,
+      "sha256": "d3f8a531a42857ee87b702442258cb618113db5b577a2cf482950c6797537669"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe/M04/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "329577a8312a576633a0029303c805658c9ac70251b61f4809c2d04312490cee"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_allmic_nodev/M04/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "329577a8312a576633a0029303c805658c9ac70251b61f4809c2d04312490cee"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9746879,
+      "sha256": "d3f8a531a42857ee87b702442258cb618113db5b577a2cf482950c6797537669"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/train_stage1.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/train_stage2.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/train_stage3.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9746879,
+      "sha256": "d3f8a531a42857ee87b702442258cb618113db5b577a2cf482950c6797537669"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/test_headmic.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/train_monitor64.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/train_monitor100.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/fixed_reference.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/fixed_reference.jsonl",
+      "kind": "manifest",
+      "bytes": 503,
+      "sha256": "a8a447a4e0970e8832e5f6240861505dbc5df25ccb74866a9213c5c159d9e21f"
+    },
+    {
+      "source": "CP-DSR/datasets/TORGO/loso/severe_headmic_nodev/M04/phoneme/audit.json",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/audit.json",
+      "kind": "manifest",
+      "bytes": 939,
+      "sha256": "329577a8312a576633a0029303c805658c9ac70251b61f4809c2d04312490cee"
+    },
+    {
+      "source": "CP-DSR/protocols/cdsd/train.jsonl",
+      "relative": "manifests/protocols.v1/cdsd/train.jsonl",
+      "kind": "manifest",
+      "bytes": 23752241,
+      "sha256": "9e855a19ce423e6d0394da25ee979d38e16e4422f5321bbbc374c8c68f35df89"
+    },
+    {
+      "source": "CP-DSR/protocols/cdsd/dev.jsonl",
+      "relative": "manifests/protocols.v1/cdsd/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 2966830,
+      "sha256": "c1626aff29eb0b48deb49d5b2be63ae36612553b57c19b9afac00a180d1dd510"
+    },
+    {
+      "source": "CP-DSR/protocols/cdsd/test.jsonl",
+      "relative": "manifests/protocols.v1/cdsd/test.jsonl",
+      "kind": "manifest",
+      "bytes": 2969840,
+      "sha256": "0352ea11af95e0b4a39a2141d97f41cbe0f7c816e93dca0e962afc6566632c5b"
+    },
+    {
+      "source": "CP-DSR/protocols/uaspeech/train.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/train.jsonl",
+      "kind": "manifest",
+      "bytes": 62328502,
+      "sha256": "7b85c89dea42a21a9db52de40b28f9cb52ca9e78a45a7776d419944a08ee437d"
+    },
+    {
+      "source": "CP-DSR/protocols/uaspeech/dev.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 714278,
+      "sha256": "5b86a0a279b6199a11d71764500565552ba8767cda68ed1d6a69349a12e67539"
+    },
+    {
+      "source": "CP-DSR/protocols/uaspeech/train_corpus.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 13691967,
+      "sha256": "9b0f4c58f439b4fc47870ed090f4f372e304d26ab3c8daf587c6ad56bdeb90b8"
+    },
+    {
+      "source": "CP-DSR/protocols/uaspeech/test.jsonl",
+      "relative": "manifests/protocols.v1/uaspeech/test.jsonl",
+      "kind": "manifest",
+      "bytes": 458074,
+      "sha256": "fc9b04f678539c400c8b0cf0c8cd3a10396f709618e50414e612521cad3a3fe2"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_utterance/train.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train.jsonl",
+      "kind": "manifest",
+      "bytes": 113366070,
+      "sha256": "0f18a53b6625d15d7e155f4a84d10d416262aece80729af4a7c7aedc37748477"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_utterance/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 443747,
+      "sha256": "33245ea7bd6fcea1df07a017a2989978b1161f40e660799f6f131fe30dacc427"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_utterance/train_corpus.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 4159388,
+      "sha256": "79c90c116e2e038fa89c4c3868ad045af18f922148dac4cd549145a8b59a1cbb"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_utterance/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_utterance/test.jsonl",
+      "kind": "manifest",
+      "bytes": 128403,
+      "sha256": "7c5ef0974838b7ef631917feca0883deb01bece2bfac2a613d3a3467b3b9474f"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/F01/train.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122528465,
+      "sha256": "762543369f0e1929fa284078494592630b9dd22ee0fe7eb7e86b637f37300703"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/F01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 829143,
+      "sha256": "b02a43d6fb7c9d6c06ca53ee025edf227a05a4915899da44ad3da1719454b112"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/F01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 46672,
+      "sha256": "5aa23df883ca4214f0b3c51455907940b3b4073c62b66ede1f7c69c8a5734bc4"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/F01/train_corpus.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/F01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9645744,
+      "sha256": "6d7c6cdc38dfda13f3d67c708ae2f54cdb2b6dc5f7a4cd4682f27ed8552a576e"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M01/train.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train.jsonl",
+      "kind": "manifest",
+      "bytes": 121914021,
+      "sha256": "21fd1819e3acb9de1f800b8ede8d3a5a8162db4c01a27c7ed9a8b44a3eb32375"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M01/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 859232,
+      "sha256": "95a9373a226e564ed08e06066e2e2626ed142933bc28ca64f07f88370dcddb6a"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M01/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/test.jsonl",
+      "kind": "manifest",
+      "bytes": 149051,
+      "sha256": "b7d47a5d14d0f135fbf262f6eeaf39747f0399d762d275fc6b4c63cd062e1222"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M01/train_corpus.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M01/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9031300,
+      "sha256": "e174791d4e2e3074263942788f322bf32fae5f154630d5fa18091ec337f6d717"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M02/train.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122015156,
+      "sha256": "41861d50d7f7df7f81b5f519610bf64706d968432dc3d9c677fab294a74f2d9d"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M02/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 728458,
+      "sha256": "9f7b5d0be33b285e4a223de7940327600e91af30246c558be14256057128694d"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M02/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/test.jsonl",
+      "kind": "manifest",
+      "bytes": 155131,
+      "sha256": "79ee76ec7e12d882bfb39892eccd422029efa38757a14e9405d9f80202a9c792"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M02/train_corpus.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M02/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9132435,
+      "sha256": "857b9bd8dbaced1a37d349d14e72ff49d3e00edddd01ae9edef21b9c2e446124"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M04/train.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train.jsonl",
+      "kind": "manifest",
+      "bytes": 122629600,
+      "sha256": "a4d7ddfb8939699689841e20e8bab97764228551f63cf922af8c8d86f6e6e68e"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M04/dev.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/dev.jsonl",
+      "kind": "manifest",
+      "bytes": 247808,
+      "sha256": "7cb4489d2c0672644705b8c11bfd4253e3b40ebc55cceea7caf169634f547b63"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M04/test.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/test.jsonl",
+      "kind": "manifest",
+      "bytes": 110487,
+      "sha256": "a42f9daaa9068288301d89ddfdbce854c6e56fab2d42ef4b9bd0edc5969721b7"
+    },
+    {
+      "source": "CP-DSR/protocols/torgo_loso/M04/train_corpus.jsonl",
+      "relative": "manifests/protocols.v1/torgo_loso/M04/train_corpus.jsonl",
+      "kind": "manifest",
+      "bytes": 9746879,
+      "sha256": "d3f8a531a42857ee87b702442258cb618113db5b577a2cf482950c6797537669"
+    }
+  ]
+}

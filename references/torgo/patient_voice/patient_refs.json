@@ -1,0 +1,74 @@
+{
+  "F01": {
+    "speaker": "F01",
+    "text": "GIVING THOSE WHO OBSERVE HIM A PRONOUNCED FEELING OF THE UTMOST RESPECT",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F01/Session1/wav_headMic/0035.wav",
+    "duration": 12.421625,
+    "words": 12,
+    "microphone": "headMic",
+    "md5": "cdcd436bd321b02382098d45df652eef"
+  },
+  "F03": {
+    "speaker": "F03",
+    "text": "IF YOU DESTROY CONFIDENCE IN BANKS YOU DO SOMETHING TO THE ECONOMY HE SAID",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F03/Session2/wav_headMic/0006.wav",
+    "duration": 14.1100625,
+    "words": 14,
+    "microphone": "headMic",
+    "md5": "6d52a42ae1701a4f7a35baa12834e62a"
+  },
+  "F04": {
+    "speaker": "F04",
+    "text": "HE FURTHER PROPOSED GRANTS OF AN UNSPECIFIED SUM FOR EXPERIMENTAL HOSPITALS",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/F04/Session2/wav_headMic/0183.wav",
+    "duration": 9.95,
+    "words": 11,
+    "microphone": "headMic",
+    "md5": "c62bae2f581b316ad53e68dc1bc4e28c"
+  },
+  "M01": {
+    "speaker": "M01",
+    "text": "IF YOU DESTROY CONFIDENCE IN BANKS YOU DO SOMETHING TO THE ECONOMY HE SAID",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M01/Session2_3/wav_headMic/0111.wav",
+    "duration": 16.083875,
+    "words": 14,
+    "microphone": "headMic",
+    "md5": "36164594a64892a042d1960f4c0a0307"
+  },
+  "M02": {
+    "speaker": "M02",
+    "text": "IT ALSO PROVIDES FOR FUNDS TO CLEAR SLUMS AND HELP COLLEGES BUILD DORMITORIES",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M02/Session2/wav_headMic/0134.wav",
+    "duration": 17.4750625,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "b2be3db171ab8ae9026be9fa19520e68"
+  },
+  "M03": {
+    "speaker": "M03",
+    "text": "HE FURTHER PROPOSED GRANTS OF AN UNSPECIFIED SUM FOR EXPERIMENTAL HOSPITALS",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M03/Session2/wav_headMic/0362.wav",
+    "duration": 7.6600625,
+    "words": 11,
+    "microphone": "headMic",
+    "md5": "190aaad7c17cf92806a609ae83d8048c"
+  },
+  "M04": {
+    "speaker": "M04",
+    "text": "TWICE EACH DAY HE PLAYS SKILLFULLY AND WITH ZEST UPON OUR SMALL ORGAN",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M04/Session2/wav_headMic/0100.wav",
+    "duration": 18.4450625,
+    "words": 13,
+    "microphone": "headMic",
+    "md5": "2afaadd08015069639862c75e75e8852"
+  },
+  "M05": {
+    "speaker": "M05",
+    "text": "HE FURTHER PROPOSED GRANTS OF AN UNSPECIFIED SUM FOR EXPERIMENTAL HOSPITALS",
+    "path": "/cpfs01/projects-HDD/cfff-01ff502a0784_HDD/public/gaohuatong/autodl-tmp/TORGO/M05/Session2/wav_headMic/0146.wav",
+    "duration": 19.235,
+    "words": 11,
+    "microphone": "headMic",
+    "md5": "19c0cc93f0ca43d6a194653ede2a4c5f"
+  }
+}

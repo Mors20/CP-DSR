@@ -1,0 +1,13 @@
+.runtime*/
+outputs/
+__pycache__/
+*.pyc
+checkpoints/*
+!checkpoints/README.md
+pretrained/*
+!pretrained/README.md
+/manifests/protocols.v1/torgo_utterance/train.jsonl
+/manifests/protocols.v1/torgo_loso/M02/train.jsonl
+/manifests/protocols.v1/torgo_loso/M04/train.jsonl
+/manifests/protocols.v1/torgo_loso/F01/train.jsonl
+/manifests/protocols.v1/torgo_loso/M01/train.jsonl

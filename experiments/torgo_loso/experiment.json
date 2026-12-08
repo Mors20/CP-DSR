@@ -1,0 +1,18 @@
+{
+  "id": "torgo_loso",
+  "title": "TORGO leave-one-speaker-out",
+  "methods": [
+    "cosyvoice",
+    "qwen_tts",
+    "gpt_sovits",
+    "valle",
+    "asr_tts",
+    "unit_based",
+    "flow_matching"
+  ],
+  "manifests": {
+    "train": "manifests/protocols.v1/torgo_loso/{fold}/train.jsonl",
+    "dev": "manifests/protocols.v1/torgo_loso/{fold}/dev.jsonl",
+    "test": "manifests/protocols.v1/torgo_loso/{fold}/test.jsonl"
+  }
+}

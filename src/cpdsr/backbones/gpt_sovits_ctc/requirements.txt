@@ -1,0 +1,11 @@
+torch
+torchaudio
+transformers
+soundfile
+numpy
+librosa
+einops
+jiwer
+openai-whisper
+wordsegment
+

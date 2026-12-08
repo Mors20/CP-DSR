@@ -1,0 +1,18 @@
+{
+  "id": "torgo_utterance_heldout",
+  "title": "TORGO utterance-held-out",
+  "methods": [
+    "cosyvoice",
+    "qwen_tts",
+    "gpt_sovits",
+    "valle",
+    "asr_tts",
+    "unit_based",
+    "flow_matching"
+  ],
+  "manifests": {
+    "train": "manifests/protocols.v1/torgo_utterance/train.jsonl",
+    "dev": "manifests/protocols.v1/torgo_utterance/dev.jsonl",
+    "test": "manifests/protocols.v1/torgo_utterance/test.jsonl"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "uaspeech",
+  "title": "UASpeech benchmark",
+  "methods": [
+    "cosyvoice"
+  ],
+  "manifests": {
+    "train": "manifests/protocols.v1/uaspeech/train.jsonl",
+    "dev": "manifests/protocols.v1/uaspeech/dev.jsonl",
+    "test": "manifests/protocols.v1/uaspeech/test.jsonl"
+  }
+}
